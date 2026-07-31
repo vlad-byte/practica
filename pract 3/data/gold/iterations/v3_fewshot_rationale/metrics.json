@@ -1,0 +1,188 @@
+{
+  "n": 277,
+  "component": {
+    "kappa": 0.6585,
+    "accuracy": 0.7401,
+    "labels": [
+      "auth",
+      "data",
+      "logic",
+      "network",
+      "none",
+      "system",
+      "ui"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        6,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        50,
+        3,
+        11,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        3,
+        8,
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        0,
+        4,
+        0,
+        83,
+        8,
+        3
+      ],
+      [
+        2,
+        0,
+        2,
+        1,
+        2,
+        33,
+        2
+      ],
+      [
+        1,
+        0,
+        4,
+        0,
+        1,
+        2,
+        23
+      ]
+    ],
+    "per_class_recall": {
+      "auth": 1.0,
+      "data": 0.4286,
+      "logic": 0.6579,
+      "network": 0.6154,
+      "none": 0.8384,
+      "system": 0.7857,
+      "ui": 0.7419
+    }
+  },
+  "quality": {
+    "kappa": 0.7099,
+    "accuracy": 0.7762,
+    "labels": [
+      "functional",
+      "none",
+      "performance",
+      "portability",
+      "reliability",
+      "security",
+      "usability"
+    ],
+    "confusion_matrix": [
+      [
+        51,
+        5,
+        1,
+        0,
+        2,
+        0,
+        9
+      ],
+      [
+        2,
+        78,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        13,
+        7,
+        0,
+        0
+      ],
+      [
+        17,
+        1,
+        0,
+        2,
+        47,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        6,
+        4,
+        0,
+        0,
+        1,
+        1,
+        16
+      ]
+    ],
+    "per_class_recall": {
+      "functional": 0.75,
+      "none": 0.9398,
+      "performance": 1.0,
+      "portability": 0.65,
+      "reliability": 0.7015,
+      "security": 0.6667,
+      "usability": 0.5714
+    }
+  },
+  "severity": {
+    "kappa_quadratic": 0.8639,
+    "accuracy": 0.7401,
+    "mean_abs_error": 0.2744
+  },
+  "version": "v3_fewshot_rationale",
+  "description": "+ rationale (объяснение 'почему') к каждому few-shot примеру.",
+  "model": "yandexgpt-lite",
+  "elapsed_sec": 26.5,
+  "n_errors": 0,
+  "n_moderation_blocked": 2
+}

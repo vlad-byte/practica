@@ -1,0 +1,30 @@
+{"gold_id": 61, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: add monster type data to the database app."}
+{"gold_id": 62, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Wallpaper blur behavior forces double-tapping every few seconds — core behavior works against the user."}
+{"gold_id": 63, "component": "system", "quality": "portability", "severity": 3, "rationale": "Since Android 4.4.4 the app shows no stats, only a load error — broken by OS update."}
+{"gold_id": 64, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: show networks from past runs on the in-app map instead of KML export workaround."}
+{"gold_id": 65, "component": "none", "quality": "usability", "severity": 1, "rationale": "User cannot figure out how to use the app / load games — missing onboarding or guidance."}
+{"gold_id": 66, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Adding own image fails with an ERROR — key content-creation feature broken."}
+{"gold_id": 67, "component": "auth", "quality": "reliability", "severity": 2, "rationale": "Registration rejects every username and there is no password recovery — account access blocked."}
+{"gold_id": 68, "component": "system", "quality": "performance", "severity": 2, "rationale": "Update/download takes hours and burns mobile data — resource and speed problem."}
+{"gold_id": 69, "component": "none", "quality": "usability", "severity": 1, "rationale": "Vague complaint that games cannot be played / unclear how — no specifics."}
+{"gold_id": 70, "component": "network", "quality": "reliability", "severity": 2, "rationale": "Next-day puzzles fail to download on Droid Turbo — content download broken."}
+{"gold_id": 71, "component": "system", "quality": "reliability", "severity": 2, "rationale": "Root binary fails to install on the device — install step of core function fails."}
+{"gold_id": 72, "component": "none", "quality": "usability", "severity": 1, "rationale": "User does not understand how to install games into the emulator — guidance gap."}
+{"gold_id": 73, "component": "ui", "quality": "functional", "severity": 1, "rationale": "No landscape rotation support on tablet — missing orientation capability."}
+{"gold_id": 74, "component": "system", "quality": "reliability", "severity": 2, "rationale": "App never requests root access so hosts file cannot be modified despite device being rooted."}
+{"gold_id": 75, "component": "system", "quality": "reliability", "severity": 2, "rationale": "Alarm plays as a notification sound instead of alarm — audio channel/permissions defect."}
+{"gold_id": 76, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: add Santali font support to the keyboard."}
+{"gold_id": 77, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Score cursor runs ~20 notes ahead of the audio — sync between playback and display is wrong."}
+{"gold_id": 78, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Graphical display becomes nearly unreadable when drilling into folders with many items."}
+{"gold_id": 79, "component": "none", "quality": "performance", "severity": 2, "rationale": "App is much slower than a competitor — general slowness, component not identifiable."}
+{"gold_id": 80, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 81, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: per-day notes in the habit tracker."}
+{"gold_id": 82, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Sending chat messages immediately crashes the app; cache clearing does not help."}
+{"gold_id": 83, "component": "none", "quality": "reliability", "severity": 3, "rationale": "Crashed twice within two minutes of first use — unstable, location unknown."}
+{"gold_id": 84, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Scroll position saving behavior ruins the reading experience — annoying UI behavior."}
+{"gold_id": 85, "component": "network", "quality": "reliability", "severity": 3, "rationale": "After update downloads show progress but transfer nothing; reinstall does not help — core download broken."}
+{"gold_id": 86, "component": "system", "quality": "portability", "severity": 3, "rationale": "On Lollipop menus render wrong, calls cannot be hung up, notification stuck — broken on this OS version."}
+{"gold_id": 87, "component": "network", "quality": "reliability", "severity": 3, "rationale": "Used to connect to the TV, now cannot connect at all — the app's single purpose fails."}
+{"gold_id": 88, "component": "system", "quality": "reliability", "severity": 3, "rationale": "After the newest update the app will not even start — update regression."}
+{"gold_id": 89, "component": "logic", "quality": "security", "severity": 1, "rationale": "Complaint about culturally offensive sticker content — content governance concern."}
+{"gold_id": 90, "component": "none", "quality": "none", "severity": 0, "rationale": "Incoherent fragment, noise."}

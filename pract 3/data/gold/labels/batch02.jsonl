@@ -1,0 +1,30 @@
+{"gold_id": 31, "component": "logic", "quality": "usability", "severity": 1, "rationale": "Forced markdown formatting with no option to disable — lack of user control, irritating."}
+{"gold_id": 32, "component": "system", "quality": "portability", "severity": 3, "rationale": "Force-closes on a newer device/Android 4.4 while it worked on the old one — device-specific failure."}
+{"gold_id": 33, "component": "data", "quality": "reliability", "severity": 2, "rationale": "Sync with external service (OneOffice) could not be made to work."}
+{"gold_id": 34, "component": "logic", "quality": "security", "severity": 1, "rationale": "Complaint about missing content moderation: pirated-content groups are not blocked — abuse/governance concern."}
+{"gold_id": 35, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic positive comment."}
+{"gold_id": 36, "component": "network", "quality": "reliability", "severity": 2, "rationale": "App opens but shows nothing from the paired external device (Striiv) — device integration fails."}
+{"gold_id": 37, "component": "data", "quality": "reliability", "severity": 3, "rationale": "App loses stored files — data loss in a file-storage app is critical."}
+{"gold_id": 38, "component": "none", "quality": "reliability", "severity": 3, "rationale": "App crashes and studying cannot continue; crash location not identifiable."}
+{"gold_id": 39, "component": "network", "quality": "reliability", "severity": 3, "rationale": "Music downloads do not work at all — the app's core download pipeline fails."}
+{"gold_id": 40, "component": "auth", "quality": "reliability", "severity": 3, "rationale": "Login to last.fm always fails with Network Error despite correct credentials and good internet."}
+{"gold_id": 41, "component": "system", "quality": "performance", "severity": 2, "rationale": "Severe battery drain and phone heating attributed to the service — resource consumption problem."}
+{"gold_id": 42, "component": "system", "quality": "portability", "severity": 3, "rationale": "Does not work on a specific device (Lenovo Vibe Z)."}
+{"gold_id": 43, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Praise with a gap: catalog does not have every song wanted — content coverage limitation."}
+{"gold_id": 44, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Confusing, jargon-labeled buttons; user asks to make the UI simpler."}
+{"gold_id": 45, "component": "system", "quality": "portability", "severity": 2, "rationale": "Installer and recovery flashing fail on LG H812 — installation blocked on this device setup."}
+{"gold_id": 46, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Core behavior erratic: toggles wifi on/off seemingly at random, no visible correct function."}
+{"gold_id": 47, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 48, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Cannot start m4a/m4b audiobook files from the app though they play via other remotes — format handling gap."}
+{"gold_id": 49, "component": "system", "quality": "portability", "severity": 3, "rationale": "Does not work on Android 7.1.1 — broken on latest OS version."}
+{"gold_id": 50, "component": "none", "quality": "none", "severity": 0, "rationale": "Cryptic short comment, no problem stated."}
+{"gold_id": 51, "component": "none", "quality": "none", "severity": 0, "rationale": "Mild praise, no problem."}
+{"gold_id": 52, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 53, "component": "none", "quality": "none", "severity": 0, "rationale": "Praise, no actionable content."}
+{"gold_id": 54, "component": "system", "quality": "usability", "severity": 1, "rationale": "Constant forced updates annoy the user — update process friction."}
+{"gold_id": 55, "component": "none", "quality": "none", "severity": 0, "rationale": "Non-English/incoherent text, noise."}
+{"gold_id": 56, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 57, "component": "system", "quality": "reliability", "severity": 2, "rationale": "Update fails with error -502 and a dependent app stops working — update mechanism failure."}
+{"gold_id": 58, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Emulator does not work even with BIOS installed correctly — core function fails entirely."}
+{"gold_id": 59, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 60, "component": "logic", "quality": "functional", "severity": 3, "rationale": "ROM recognition wrongly rejects every valid PSP game file — validation logic broken, app unusable."}

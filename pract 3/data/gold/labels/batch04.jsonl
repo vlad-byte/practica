@@ -1,0 +1,30 @@
+{"gold_id": 91, "component": "system", "quality": "portability", "severity": 2, "rationale": "Emulator does not work on Note 4 (Lollipop) while fine on S4 — device/OS-specific incompatibility."}
+{"gold_id": 92, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Hosts modification does not achieve the intended effect; connectivity reported bad afterwards."}
+{"gold_id": 93, "component": "system", "quality": "portability", "severity": 3, "rationale": "Cannot install the app on Lenovo Vibe S1 while it installs fine on another Lenovo model."}
+{"gold_id": 94, "component": "system", "quality": "portability", "severity": 3, "rationale": "App not working at all on MIUI 8 firmware."}
+{"gold_id": 95, "component": "none", "quality": "usability", "severity": 2, "rationale": "Poor/no documentation, certificate setup impossible to figure out — hours wasted on configuration."}
+{"gold_id": 96, "component": "network", "quality": "reliability", "severity": 3, "rationale": "Tram times never load anymore — the app's core data feed is broken."}
+{"gold_id": 97, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Limited color/shade capability, not suitable for professional use — capability gap."}
+{"gold_id": 98, "component": "system", "quality": "portability", "severity": 2, "rationale": "Stable release outdated and lacks proper Android 5.0+ support; only slower debug nightly works."}
+{"gold_id": 99, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 100, "component": "system", "quality": "reliability", "severity": 2, "rationale": "Keeps disabling volume control on Pixel XL — interferes with system controls."}
+{"gold_id": 101, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature requests: group search, saving messages as notes, re-download of removed images."}
+{"gold_id": 102, "component": "system", "quality": "portability", "severity": 3, "rationale": "Not working on S7 Edge despite extensive settings checks — device-specific failure."}
+{"gold_id": 103, "component": "network", "quality": "portability", "severity": 2, "rationale": "Does not work with Apple (IMAP) accounts and the description does not say so — interoperability gap."}
+{"gold_id": 104, "component": "none", "quality": "none", "severity": 0, "rationale": "Noise: emoji/question marks, no content."}
+{"gold_id": 105, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 106, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Inconsistent theming: Holo action bar mixed with Gingerbread-styled UI — visual inconsistency."}
+{"gold_id": 107, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: support for MyApps/Spotify in the player controller."}
+{"gold_id": 108, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Crashes every time a song search runs on the new device — core flow crashes."}
+{"gold_id": 109, "component": "none", "quality": "none", "severity": 0, "rationale": "Praise / neutral tip."}
+{"gold_id": 110, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Update regression: drafts cannot be found or edited, feed no longer sorted by time."}
+{"gold_id": 111, "component": "data", "quality": "security", "severity": 2, "rationale": "Note encryption does not work on Android 7 / S7 Edge — security feature broken."}
+{"gold_id": 112, "component": "none", "quality": "none", "severity": 0, "rationale": "Vague comment about old version, no concrete problem."}
+{"gold_id": 113, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Crashes every time the user tries to rate an anime — specific action crashes."}
+{"gold_id": 114, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 115, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 116, "component": "ui", "quality": "usability", "severity": 2, "rationale": "Notification replacement is confusing and strips useful functionality; user sees no point in the app."}
+{"gold_id": 117, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Wrong-letter highlighting behaves incorrectly and inconsistently — annoying display bug."}
+{"gold_id": 118, "component": "data", "quality": "reliability", "severity": 1, "rationale": "Historically lost last reading position after updates (since fixed) — position persistence issue."}
+{"gold_id": 119, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 120, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Missing zoom function noted in otherwise positive comparison — capability gap."}

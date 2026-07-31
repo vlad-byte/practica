@@ -1,0 +1,187 @@
+{
+  "n": 277,
+  "component": {
+    "kappa": 0.6255,
+    "accuracy": 0.7112,
+    "labels": [
+      "auth",
+      "data",
+      "logic",
+      "network",
+      "none",
+      "system",
+      "ui"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        7,
+        3,
+        0,
+        1,
+        2,
+        0
+      ],
+      [
+        3,
+        3,
+        46,
+        3,
+        4,
+        4,
+        13
+      ],
+      [
+        0,
+        0,
+        5,
+        5,
+        0,
+        3,
+        0
+      ],
+      [
+        1,
+        0,
+        5,
+        0,
+        81,
+        8,
+        4
+      ],
+      [
+        3,
+        0,
+        2,
+        1,
+        2,
+        34,
+        0
+      ],
+      [
+        1,
+        0,
+        4,
+        0,
+        2,
+        2,
+        22
+      ]
+    ],
+    "per_class_recall": {
+      "auth": 1.0,
+      "data": 0.5,
+      "logic": 0.6053,
+      "network": 0.3846,
+      "none": 0.8182,
+      "system": 0.8095,
+      "ui": 0.7097
+    }
+  },
+  "quality": {
+    "kappa": 0.6252,
+    "accuracy": 0.7076,
+    "labels": [
+      "functional",
+      "none",
+      "performance",
+      "portability",
+      "reliability",
+      "security",
+      "usability"
+    ],
+    "confusion_matrix": [
+      [
+        49,
+        1,
+        2,
+        0,
+        2,
+        0,
+        14
+      ],
+      [
+        4,
+        73,
+        2,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        14,
+        3,
+        0,
+        0
+      ],
+      [
+        22,
+        1,
+        0,
+        4,
+        39,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        10,
+        1,
+        0,
+        2,
+        1,
+        1,
+        13
+      ]
+    ],
+    "per_class_recall": {
+      "functional": 0.7206,
+      "none": 0.8795,
+      "performance": 0.875,
+      "portability": 0.7,
+      "reliability": 0.5821,
+      "security": 0.3333,
+      "usability": 0.4643
+    }
+  },
+  "severity": {
+    "kappa_quadratic": 0.8547,
+    "accuracy": 0.7076,
+    "mean_abs_error": 0.296
+  },
+  "version": "v1_zeroshot",
+  "description": "Zero-shot: только таксономия и правила, без примеров.",
+  "model": "yandexgpt-lite",
+  "elapsed_sec": 41.6,
+  "n_errors": 2
+}

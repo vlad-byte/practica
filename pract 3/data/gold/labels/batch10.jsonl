@@ -1,0 +1,30 @@
+{"gold_id": 271, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Search found none of the songs the user looked for — catalog/search coverage failure."}
+{"gold_id": 272, "component": "none", "quality": "usability", "severity": 1, "rationale": "User asks how to play — onboarding/guidance gap."}
+{"gold_id": 273, "component": "none", "quality": "none", "severity": 0, "rationale": "Mild comparison to competitors, no concrete problem."}
+{"gold_id": 274, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Feature request: refresh button for notifications."}
+{"gold_id": 275, "component": "none", "quality": "none", "severity": 0, "rationale": "Humorous praise."}
+{"gold_id": 276, "component": "data", "quality": "functional", "severity": 1, "rationale": "Feature request: import decks from SD card instead of internal storage only."}
+{"gold_id": 277, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Flash fires even when switched off, last picture never shown, camera settings ignored in favor of app defaults."}
+{"gold_id": 278, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Freezes, quits on device sleep, graphics glitches, bad controls, missing save states — emulator effectively unusable."}
+{"gold_id": 279, "component": "none", "quality": "none", "severity": 0, "rationale": "Praise text (mismatched 1-star), no problem stated."}
+{"gold_id": 280, "component": "system", "quality": "performance", "severity": 2, "rationale": "Service always running, slows the phone and drains battery."}
+{"gold_id": 281, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 282, "component": "none", "quality": "none", "severity": 0, "rationale": "Positive comment despite 1 star, no problem."}
+{"gold_id": 283, "component": "ui", "quality": "usability", "severity": 2, "rationale": "Clunky obscure interface, slow opening of large files, forgets reading position on app switch, odd zoom/wrap — unpleasant overall UX."}
+{"gold_id": 284, "component": "none", "quality": "none", "severity": 0, "rationale": "Truncated/unclear positive comment."}
+{"gold_id": 285, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 286, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 287, "component": "ui", "quality": "usability", "severity": 1, "rationale": "App is tough to control — vague usability complaint."}
+{"gold_id": 288, "component": "none", "quality": "none", "severity": 0, "rationale": "Unclear short request for an update, no concrete problem."}
+{"gold_id": 289, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 290, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Character becomes invisible when the race starts and the game crashes after a few seconds."}
+{"gold_id": 291, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Keyboard forgets the last used layout; no way to set a default — settings persistence regression."}
+{"gold_id": 292, "component": "ui", "quality": "reliability", "severity": 1, "rationale": "Widgets disappear after every reboot — state not restored, called a small issue by the user."}
+{"gold_id": 293, "component": "system", "quality": "usability", "severity": 1, "rationale": "User confused whether the app unroots the device and cannot find an uninstall option."}
+{"gold_id": 294, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 295, "component": "system", "quality": "reliability", "severity": 2, "rationale": "A game cannot be played because of Play Services trouble — platform service failure blocks a dependent app."}
+{"gold_id": 296, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: add notification panel to the clean status bar tool."}
+{"gold_id": 297, "component": "network", "quality": "reliability", "severity": 2, "rationale": "Downloads mostly fail — only one song ever downloaded successfully."}
+{"gold_id": 298, "component": "system", "quality": "reliability", "severity": 3, "rationale": "After the new update the app crashes before it even opens — update regression."}
+{"gold_id": 299, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 300, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Posting pictures does not work in the wrapper — broken feature, user annoyed."}

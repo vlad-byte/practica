@@ -1,0 +1,394 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\usepackage{polyglossia}
+\setmainlanguage{russian}
+\setotherlanguage{english}
+
+\usepackage{amsmath}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.misc}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=6pt}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.4em}
+\usepackage{setspace}
+\setstretch{1.06}
+
+\definecolor{accent}{HTML}{2A78D6}
+\definecolor{aqua}{HTML}{1BAF7A}
+\definecolor{amber}{HTML}{EDA100}
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{muted}{HTML}{898781}
+\definecolor{hair}{HTML}{E1E0D9}
+
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{\thesubsection}{0.6em}{}
+\titlespacing{\section}{0pt}{16pt}{8pt}
+\titlespacing{\subsection}{0pt}{12pt}{6pt}
+
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\code}[1]{\textsf{\small #1}}
+\newcommand{\kap}{\ensuremath{\kappa}}
+
+\begin{document}
+
+% ─────────────────────────── Титульный лист ───────────────────────────
+\begin{titlepage}
+\centering
+\vspace*{2.2cm}
+{\color{muted}\large Направление «Информатика и вычислительная техника» · практика №3\par}
+\vspace{1.6cm}
+{\huge\bfseries Анализ потока комментариев для локализации проблем\\[4pt] в архитектуре и качестве ПО\par}
+\vspace{1.0cm}
+{\Large компонент архитектуры $\times$ ISO/IEC 25010 $\times$ сигнальные ключевые слова\par}
+\vspace{2.2cm}
+\begin{tikzpicture}
+\foreach \x/\c/\t in {0/accent/component, 4.6/aqua/quality, 9.2/amber/severity}{
+  \node[draw=\c, thick, rounded corners=3pt, minimum width=4.1cm, minimum height=1.05cm,
+        font=\sffamily] at (\x,0) {\t};
+}
+\end{tikzpicture}
+\vspace{2.4cm}
+
+{\large Хмилевский Алексей\par}
+\vspace{0.4cm}
+{\color{muted} 288\,065 отзывов · 27\,000 размеченных · 6\,982 сигнала · 25 ячеек карты\par}
+\vfill
+{\color{muted} Июль 2026\par}
+\end{titlepage}
+
+% ─────────────────────────── 1. Введение ───────────────────────────
+\section{Введение и постановка задачи}
+
+По большому потоку комментариев о программном продукте можно определить, \emph{в чём именно}
+состоят его проблемы. Цель работы --- связать три измерения: (1)~компоненты архитектуры ПО,
+(2)~характеристики качества по ISO/IEC 25010, (3)~сигнальные ключевые слова в отзывах --- и
+получить \textbf{карту сигналов}: отображение \emph{ключевое слово $\to$ (компонент,
+характеристика качества, вес)}. Работа выполнена на англоязычных отзывах (согласовано с
+руководителем), что открывает доступ к стандартному инструментарию области app review mining
+(Dąbrowski et al., 2022; Maalej et al., 2016; Monroe et al. --- метод Fightin' Words).
+
+Итоговый пайплайн показан на рис.~\ref{fig:pipeline}; каждый блок описан в разделе~\ref{sec:process}.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+  node distance=9mm and 5mm,
+  box/.style={draw=hair, fill=white, thick, rounded corners=2.5pt, minimum height=8.5mm,
+              inner xsep=2.5mm, font=\sffamily\footnotesize, align=center},
+  hl/.style={draw=accent},
+  arr/.style={-{Stealth[length=2mm]}, color=muted, thick}]
+\node[box] (d) {Корпус 288k\\F-Droid};
+\node[box, right=of d] (g) {Gold-разметка\\300, вручную};
+\node[box, hl, right=of g] (c) {Калибровка LLM\\7 итераций промпта};
+\node[box, right=of c] (m) {Массовая разметка\\27k, Haiku};
+\node[box, below=of d] (b) {Модели: TF-IDF $\to$\\DistilBERT $\to$ DeBERTa};
+\node[box, right=of b] (i) {Инференс\\133k отзывов};
+\node[box, hl, right=of i] (s) {Карта сигналов\\Fightin' Words};
+\node[box, right=of s] (v) {Валидация\\GitHub issues};
+\draw[arr] (d) -- (g);
+\draw[arr] (g) -- (c);
+\draw[arr] (c) -- (m);
+\draw[arr, rounded corners=3pt] (m.south) -- ++(0,-3.2mm) -| (b.north);
+\draw[arr] (b) -- (i);
+\draw[arr] (i) -- (s);
+\draw[arr] (s) -- (v);
+\end{tikzpicture}
+\caption{Пайплайн работы. Синим выделены этапы с оригинальными методическими результатами.}
+\label{fig:pipeline}
+\end{figure}
+
+% ─────────────────────────── 2. Гипотезы ───────────────────────────
+\section{Гипотезы}
+
+\begin{itemize}
+\item[\textbf{H1.}] Современная LLM при откалиброванном промпте способна размечать отзывы по
+двухосевой таксономии с согласием на уровне экспертов-людей (ориентир: \kap{}\,$\approx$\,0.72 ---
+согласие экспертов в датасете GitReq по тем же характеристикам ISO 25010).
+\item[\textbf{H2.}] Компактный трансформер, обученный на \emph{шумных} LLM-метках, способен
+приблизиться к качеству консенсуса нескольких LLM-прогонов (эффект усреднения шума).
+\item[\textbf{H3.}] Сигнальные слова двумерны: один и тот же терм в разных ячейках
+«компонент $\times$ качество» несёт разный смысл и разную серьёзность --- т.е. карта сигналов
+не сводима к одномерному словарю «плохих слов».
+\item[\textbf{H4.}] Сигналы, извлечённые из отзывов, соответствуют реальным дефектам,
+фиксируемым разработчиками в issue-трекерах тех же приложений.
+\end{itemize}
+
+Все четыре гипотезы получили подтверждение (раздел~\ref{sec:conclusions}).
+
+% ─────────────────────────── 3. Данные ───────────────────────────
+\section{Данные}
+
+Корпус --- \code{sealuzh/app\_reviews} (Hugging Face): 288\,065 отзывов Google Play на
+395 \emph{опенсорсных} приложений каталога F-Droid, 23 категории. Выбор мотивирован двумя
+свойствами: объём и --- главное --- наличие у каждого приложения публичного issue-трекера,
+что даёт второй канал данных и материал для валидации (требование ТЗ о нескольких каналах).
+
+Особенности, выявленные при разведочном анализе: 36\,\% сырых отзывов принадлежит одному
+приложению (Google Play Services) --- при формировании выборок вводился лимит на приложение;
+половина отзывов короче шести слов; 67\,тыс.\ точных дубликатов. Очистка (дедупликация, длина
+6--120 слов, доля ASCII $\geq 0.9$ как эвристика английского) оставила
+\textbf{133\,177 осмысленных уникальных отзывов}.
+
+% ─────────────────────────── 4. Таксономия ───────────────────────────
+\section{Таксономия}
+
+Каждый отзыв получает три метки (полная схема с правилами спорных случаев --- \code{TAXONOMY.md}).
+
+\begin{table}[h]\small
+\centering
+\begin{tabular}{@{}p{2.1cm}p{5.4cm}p{7.6cm}@{}}
+\toprule
+\textbf{Ось} & \textbf{Классы} & \textbf{Вопрос, на который отвечает} \\
+\midrule
+component & ui, logic, data, network, auth, system + none & \emph{где} в архитектуре проблема \\
+quality (ISO 25010) & functional, reliability, performance, usability, security, portability + none & \emph{какого рода} проблема \\
+severity & 0--3 & насколько серьёзно (0 --- не проблема, 3 --- приложение неюзабельно) \\
+\bottomrule
+\end{tabular}
+\caption{Три оси разметки. Восемь характеристик ISO/IEC 25010 схлопнуты до шести:
+Compatibility объединена с Portability (в отзывах неразличимы), Maintainability исключена
+(внутренняя характеристика, в пользовательских отзывах не встречается).}
+\end{table}
+
+Ключевые правила: одна доминирующая проблема на ось; запрос новой фичи $\to$ functional;
+краш без указания места $\to$ компонент none; «отлично, но X» размечается по X; сбой,
+привязанный к конкретному устройству или версии ОС, $\to$ portability, а не reliability.
+
+% ─────────────────────────── 5. Процесс ───────────────────────────
+\section{Процесс разработки}
+\label{sec:process}
+
+\subsection{Gold-датасет}
+
+300 отзывов (стратификация по звёздам с перекосом в 1--3$\star$, $\leq 8$ отзывов на приложение,
+107 приложений) размечены вручную с письменным обоснованием каждой метки. 21 показательный
+пример отобран во few-shot-пул; остальные \textbf{279 --- фиксированный eval}, на котором
+измерялись \emph{все} последующие разметчики и модели (сравнимость всех чисел работы).
+
+\subsection{Калибровка LLM-разметчика: семь итераций промпта}
+
+Разметчик калибровался циклом \emph{evaluate $\to$ анализ ошибок по confusion-матрице $\to$
+точечная правка промпта $\to$ повторный прогон}; одна версия --- одно изменение
+(рис.~\ref{fig:calibration}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/calibration.pdf}
+\caption{Согласие LLM-разметчика с gold по итерациям промпта. Основной прирост quality дали
+few-shot-примеры с обоснованиями (v2--v3) и правила из анализа ошибок (v5--v6); component
+упирается в потолок неоднозначности таксономии. Ансамбль трёх прогонов Haiku --- лучший
+разметчик по всем осям.}
+\label{fig:calibration}
+\end{figure}
+
+Главные находки калибровки:
+\begin{itemize}
+\item \textbf{Работает}: few-shot с обоснованиями «почему такая метка» (+0.09 \kap{} quality);
+правила, выведенные из измеренных ошибок, --- например, разведение
+«действие не выполнилось» (reliability) от «функции не существует» (functional) подняло recall
+reliability с 0.66 до 0.84; явное исключение «сбой на конкретном устройстве $\to$ portability».
+\item \textbf{Не работает}: chain-of-thought (поле reasoning) --- проверено дважды на разных
+моделях, прирост нулевой; дальнейшая реструктуризация промпта после v6 (проверено на v7).
+\item \textbf{Методическое}: межпрогонная дисперсия одного и того же промпта
+$\pm$0.03--0.05~\kap{} --- единичные прогоны несравнимы без ансамблирования.
+\end{itemize}
+
+После исчерпания бюджета YandexGPT разметчик был заменён на Claude Haiku (субагенты),
+который превзошёл YandexGPT-lite на всех осях. \textbf{Ансамбль трёх прогонов} (мажоритарное
+голосование, для severity --- медиана) дал итог \kap{} = 0.754 / 0.839 / 0.887 --- на уровне
+согласия экспертов-людей (GitReq: 0.72), что подтверждает \textbf{H1}.
+
+\subsection{Массовая разметка 27\,000 отзывов}
+
+Отбор: все 1--3$\star$ после очистки + keyword-выборка 4--5$\star$ (редкие классы auth,
+security, performance набрали 625--1\,759 примеров). Разметка выполнена автономным конвейером
+(рис.~\ref{fig:driver}): батчи по 120 отзывов, строгая валидация JSON-выхода, инкрементальное
+сохранение каждого батча, автоматическое ожидание при упоре в лимиты API. Размечено
+26\,978 из 27\,000 (99.9\,\%).
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[
+  node distance=4mm and 7mm,
+  box/.style={draw=hair, fill=white, thick, rounded corners=2.5pt, minimum height=8.5mm,
+              inner xsep=3mm, font=\sffamily\footnotesize, align=center},
+  arr/.style={-{Stealth[length=2mm]}, color=muted, thick}]
+\node[box] (q) {Очередь\\225 батчей $\times$ 120};
+\node[box, right=of q] (h) {Claude Haiku\\(headless CLI)};
+\node[box, right=of h] (val) {Валидатор JSONL\\($\geq$90\,\% id --- принять)};
+\node[box, right=of val] (disk) {Диск\\батч сохранён};
+\node[box, below=of h, draw=amber] (lim) {Лимит API? $\to$ пауза 20 мин\\$\to$ проба $\to$ продолжить};
+\draw[arr] (q) -- (h);
+\draw[arr] (h) -- (val);
+\draw[arr] (val) -- (disk);
+\draw[arr] (val.south) to[out=-90,in=0] node[below right, font=\scriptsize\color{muted}]{повтор при браке} (lim.east);
+\draw[arr] (lim.west) to[out=180,in=-90] (q.south);
+\end{tikzpicture}
+\caption{Автономный конвейер массовой разметки: устойчив к обрывам и лимитам, перезапуск
+безопасен (готовые батчи пропускаются).}
+\label{fig:driver}
+\end{figure}
+
+\subsection{Обучение моделей}
+
+Все модели --- multi-task: общий энкодер и три головы (component/quality/severity), суммарная
+взвешенная кросс-энтропия. Сплит 85/15 и seed фиксированы для всей линейки. Итерации:
+TF-IDF (1--2\,граммы) + LogReg/LinearSVC $\to$ DistilBERT $\to$ DeBERTa-v3-base $\to$
+\textbf{DeBERTa-v3-large} (финал). Найденные по пути улучшения: полные balanced-веса классов
+перетягивали предсказания в редкие классы --- заменены на $\sqrt{\text{balanced}}$
+(precision auth 0.53\,$\to$\,0.70); mean-pooling вместо CLS; label smoothing 0.05 против шума
+разметки; выбор лучшей эпохи по mean macro-F1 (рис.~\ref{fig:training}).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/training.pdf}
+\caption{Обучение DeBERTa-v3-large (T4, fp16, gradient checkpointing): loss продолжает падать,
+но валидация выходит на плато к 3--4 эпохе --- дальше модель зубрит шум меток; в финал уходит
+лучший чекпоинт (эпоха 4).}
+\label{fig:training}
+\end{figure}
+
+% ─────────────────────────── 6. Результаты ───────────────────────────
+\section{Сравнение моделей}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/model_ladder.pdf}
+\caption{Лестница моделей на едином gold-бенчмарке (279 отзывов). Каждый переход даёт
+измеримый прирост; финальная модель почти достигает уровня LLM-ансамбля при бесплатном
+и мгновенном инференсе.}
+\label{fig:ladder}
+\end{figure}
+
+Ключевое наблюдение (\textbf{H2}): финальная модель обучена на метках \emph{одиночного}
+прогона Haiku (\kap{}\,$\approx$\,0.70--0.74 против gold), но сама показывает на gold
+\kap{} = 0.749 по component --- модель усреднила случайный шум 23\,тыс.\ примеров и вышла на
+уровень консенсуса трёх прогонов (0.754). Известный эффект обучения на шумных метках,
+здесь --- воспроизведён и измерен.
+
+Дополнительный анализ --- \emph{огрубление таксономии}: слияние ui+logic подняло бы accuracy
+компонентной оси с 0.747 до 0.791, т.е. $\sim$40\,\% остаточных ошибок сосредоточено на одной
+семантически спорной границе. Мы сохранили полную таксономию (ТЗ разделяет представление и
+бизнес-логику), зафиксировав этот факт как свойство задачи, а не дефект модели: остаточная
+ошибка локализована на границах, где расходились бы и люди.
+
+% ─────────────────────────── 7. Карта сигналов ───────────────────────────
+\section{Карта сигналов}
+
+Финальная модель разметила все 133\,177 отзывов чистого корпуса (64\,971 --- проблемные, обе
+оси $\neq$ none); распределение по ячейкам --- рис.~\ref{fig:heatmap}. Для 25 ячеек с
+$\geq$150 отзывов извлечены различающие термы методом \textbf{Fightin' Words}: лог-отношения
+шансов с информативным априором Дирихле, значимость $|z| \geq 2.58$ ($p<0.01$). Итог ---
+\textbf{6\,982 значимых сигнала}; каждому приписан вес (z-оценка) и средняя серьёзность
+отзывов, в которых он встречается.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/heatmap.pdf}
+\caption{Число проблемных отзывов по ячейкам «компонент $\times$ качество» (шкала
+логарифмическая). Крупнейшие очаги: logic$\times$functional (запросы и дефекты фич),
+logic$\times$reliability, system$\times$portability (несовместимость с устройствами).}
+\label{fig:heatmap}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/signals_contrast.pdf}
+\caption{Двумерность сигналов (\textbf{H3}): в ячейке auth$\times$reliability термы
+account/login/locked сопровождают поломки входа (ср. серьёзность $\approx$2.5), а в
+auth$\times$functional те же лексические окрестности (password, pin, fingerprint) --- это
+\emph{запросы} функций защиты (серьёзность $\approx$0.8). Одномерный словарь «плохих слов»
+эту разницу не видит.}
+\label{fig:contrast}
+\end{figure}
+
+Практическая ценность карты: это дешёвый мониторинг без ML-инфраструктуры --- поток новых
+отзывов сканируется по словарю сигналов; всплеск сигналов конкретной ячейки указывает команде,
+какой компонент и какой аспект качества деградировал, со взвешиванием по серьёзности.
+Модель нужна была один раз --- чтобы извлечь сигналы.
+
+% ─────────────────────────── 8. Валидация ───────────────────────────
+\section{Валидация на реальных проблемах}
+
+Для приложений корпуса с активными GitHub-трекерами взяты их топ-ячейки проблем по нашим
+предсказаниям и топ-сигналы этих ячеек; сигналы искались в реальных issues репозиториев
+(GitHub Search API).
+
+\begin{table}[h]\small
+\centering
+\begin{tabular}{@{}llllp{5.6cm}@{}}
+\toprule
+\textbf{Приложение} & \textbf{Ячейка} & \textbf{Сигнал} & \textbf{Issues} & \textbf{Пример заголовка issue} \\
+\midrule
+PPSSPP & logic$\times$performance & slow & 1\,460 & Perf regression in Kidou Senshi Gundam\ldots \\
+       &                          & lag  & 378   & Pre-rendered cutscenes lag and stutter heavily \\
+WordPress & logic$\times$reliability & crash & 1\,080 & Uncaught NPE in siteResponseToSiteModel\ldots \\
+          &                          & crashes & 281 & App Review: App crashes on Reader \\
+FrostWire & network$\times$reliability & wifi & 14 & WiFi drop/recovery auto seeding not working \\
+Telegram & --- & --- & 0 & трекер GitHub-зеркала отключён (bugs.telegram.org) \\
+\bottomrule
+\end{tabular}
+\caption{Сигналы карты против реальных issue-трекеров (\textbf{H4}): от десятков до тысяч
+тематически соответствующих issues, включая дословные совпадения формулировок.}
+\end{table}
+
+% ─────────────────────────── 9. Ограничения ───────────────────────────
+\section{Ограничения}
+
+\begin{enumerate}
+\item Gold размечен одним разметчиком (LLM-ассистент в интерактивном режиме под контролем);
+каппы измеряют согласие с ним, а не с абсолютной истиной. Смягчение: письменные правила
+разметки и обоснование каждой метки.
+\item Границы data/logic и ui/logic генуинно неоднозначны; $\sim$40\,\% остаточных ошибок
+компонентной оси приходится на них (показано экспериментом с огрублением).
+\item Один источник отзывов (Google Play, опенсорсные приложения, преимущественно 2013--2017);
+перенос карты сигналов на другие домены требует перепроверки.
+\item Контент-фильтры LLM-разметчиков блокируют $\sim$1\,\% отзывов (религия, оскорбления) ---
+систематическое смещение против части негативных отзывов.
+\item Схема «одна метка на ось» редуцирует многотемные отзывы до доминирующей проблемы.
+\end{enumerate}
+
+% ─────────────────────────── 10. Выводы ───────────────────────────
+\section{Проверка гипотез и выводы}
+\label{sec:conclusions}
+
+\begin{table}[h]\small
+\centering
+\begin{tabular}{@{}lp{7.4cm}p{7.0cm}@{}}
+\toprule
+& \textbf{Гипотеза} & \textbf{Вердикт} \\
+\midrule
+H1 & LLM-разметка на уровне экспертов-людей & подтверждена: \kap{} 0.75/0.84/0.89 vs 0.72 у экспертов \\
+H2 & трансформер на шумных метках $\approx$ консенсус LLM & подтверждена: 0.749 vs 0.754 по component \\
+H3 & сигналы двумерны & подтверждена: контраст серьёзности 0.8 vs 2.5 у одних лексем \\
+H4 & сигналы соответствуют реальным багам & подтверждена на 3 из 3 проверяемых трекеров \\
+\bottomrule
+\end{tabular}
+\caption{Итог по гипотезам.}
+\end{table}
+
+Построен полный воспроизводимый пайплайн от сырых отзывов до валидированной карты сигналов.
+Требования ТЗ выполнены: таксономия «архитектура $\times$ ISO 25010»; размеченный корпус
+(300 gold + 27\,тыс.\ обучающих + 133\,тыс.\ предсказаний); измеренное согласие разметчиков;
+сравнение моделей по лестнице «классика $\to$ трансформеры $\to$ LLM» на едином бенчмарке;
+интерпретируемая карта из $\sim$7\,тыс.\ взвешенных сигналов по 25 ячейкам; валидация на
+реальных issue-трекерах. Побочные методические результаты: количественная оценка потолка
+LLM-разметки и вклада отдельных приёмов промптинга; воспроизведение денойзинг-эффекта при
+обучении на шумных метках; локализация остаточной ошибки на спорных границах таксономии.
+
+\vspace{6pt}
+\noindent\color{muted}\small Репозиторий: код, история коммитов, размеченные корпуса, полная
+карта сигналов (\code{data/signal\_map/}) и инструкция воспроизведения (\code{README.md}).
+
+\end{document}

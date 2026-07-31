@@ -1,0 +1,120 @@
+[29459] Spammy So when I first started it up I was seeing zillions of lines like this: AbsListView|D|unregisterIRListener() is called And started wondering who was spamming my logcat with this nonsense... so I opened up a line to see which PID was responsible.... Then I looked up that PID using another app. Guess who it was? com.nolawlawson.logcat THIS TOOL. Please fix.
+[168452] If you leave this on and the fone locks when you unlock it the camera will be distorted you desktop icons will be tiny and if you restart you fone it will lock up and require a hard reset.. Fix please.
+[34961] Does not work since update. Better off uninstalling.
+[164521] Error -505 App can't be installed failure code -505
+[58926] An entertaining and slightly responsive application that gets lagged every now and then. Whenever I play Angry Birds it becomes almost impossible to avoid noticing certain levels mainly those that take a great deal of RAM to run slow down. And since you are aware of the problems GTA encounters--a game which consumes a slightly large part of the phone's GPU--are you actually able to take action to remove that phrase ""slow on mobile""? I am using a Samsung Galaxy S III running Android Ver. 4.1.2 with a storage capacity of 16 GB.
+[103664] Won't work I can't do anything nothing works
+[48750] Pvr side menu not working When using the Pvr side menu the channels have the incorrect show for the time on the gui.... Also would be great to queue directories from the app to the kodi clients playlist playing the shows instead of one file at a time.
+[185554] it always says your Google play service is not updated but it is up to date. .please fix your new update. .
+[15962] Selecting a file doesn't work unfortunately. Nice besides that but that's what I needed it for
+[279583] I was using this 2 step authentication for my MFC club account to enter the verification code in order to keep safe of opening my account But when I upgraded the IOS of my iphone ..I could no onger use the verification code from this google authentication requires in my MFC club account. Now I cannot open my account. Is anybody outthere to give some idea ?
+[5218] Its too complicated and i cant play
+[166993] It's off It says the moon is under me.. and north is actually North-West it jumps really bad if I get it to actually say I'm pointed north it changes again and lastly if I change the view to landscape (Sideways) it then changed north to east. The one plus side is it shows me the constellations.
+[40782] Game Over Everything is just trying to kill you unknown cursed items mimic chest and hidden traps. Even yourself too like staving finding out the effect of potions scrolls and wands by using it for the first time. Try as much as you want but Game Over will pop out even before you reach the first dungeon boss. Feel like the character s is a carpologist...
+[21429] Unhappy It used to work so well. Then I noticed it wouls just backup some messages not all. Then i switched from the note 5 to thw HTC 10 and it worked fine. Not that ive switched to the note 7 its not working again. What's the deal with the notes ?
+[70002] Cut doesn't work If I cut and paste it just copies. The source files are never deleted. Fix it please.
+[79290] Didn't ask for it Don't want or need it but of course I can5 uninstall it so it just fills up space annoyingly!!
+[48616] Works very well as does Android Pay on a rooted phone. UPDATE: Last night after rebooting my phone I got a message that superuser's binary needed to be updated?? I had then lost root. Everything else seemed fine but even rebooting didn't restore root and there was no apparently way to """"""""""""""""fix"""""""""""""""" or """"""""""""""""update"""""""""""""""" it. This morning I reflashed the magisk v6 zip file in TRWP rebooted back to Recovery and flashed the phh-supersuer-17-magisk.zip file and then rebooted and it was back to normal. Note that the root checker sees root but not the binaries but root is working just fine.""
+[80927] How to remove it fr zenfonemax?
+[523] Doesn't work Doesn't worked for me. Uninstalled!!
+[9751] Dat notification icon tho Can't choose to have the position on top without constantly having the notification icon.... For a minimalist this is a problem....
+[9504] Very good Best app for show perfect of battery ;) Thank's
+[270892] This app it so boring beacause i update this app still not working
+[182742] My Review Its best lah because I can watch anything
+[120441] Hurts my eyes Love the app hate the new keyboard. It's more difficult to type and the screen is way too bright at night even with my brightness at the lowest setting. Would be great without the bright white keyboard and floating letters.
+[31553] Cool idea Why can't you set it to not go into sleep mode and get blurry whats the point of having art as a wallpaper if it is allways blurry
+[287809] Perpetual request to have Google account access
+[36650] love the vim but.. the app often doesn't respond to my typing
+[150044] I like this app very much ..only on draw back is that there is no video calling on this..if there will be video and voice calling then it will greatest app..plz do it as well as it is possible
+[189278] Very important for device Its very important for your mobile to run all services of app I was not opening some app without update
+[158074] Not bad Very similar to tetra I would love to see custom wallpapers for each contact and different colors for bubbles both sent and received
+[159362] As per Sion Kim can't get it to show up on the locked black screen (am using A5.1) which is the whole point of it......I would NO star if i could! I want it to work on the black sleep screen few apps explain the difference between the locked notification scree and the black sleep screen. NOTE: IMO a notification screen isn't needed as it works well as it is! Will it work on the black sleep screen?
+[146077] Takes several DAYS to send and receive messages.
+[255705] Of it stop updating by anymeans it starts from new nasty
+[4540] Galaxy s3 Cant get house of the dead 2 to work i seen a new reicast apk from website why is there no more updates here
+[32724] Es buena. La verdad es que hace el trabajo que promete. No es lento y la verdad es que va de maravilla. No s? a que se deba que no se puedan dejar las portadas pero por todo lo dem?s es muy muy bueno.
+[268535] Its size are bigger than the size of devices-ram ☺
+[50520] I hate it No reset of settings
+[44970] Gpu not showing It's a good app but for some reason it is not showing me the GPU option. My device is note - 4... SM-910H with marshmallow. 6.0.1. Please solve this issue.
+[282268] This app is so strong.I lock my account and after that I forget and delete the authenticator.And I was I trouble!
+[166662] Does not calibrate Tried for 30 min. Bahh.
+[18285] Excelent.. Very simple cpu usage monitor. Please fix on MIUI latest version (current : 6.3.5.0) cpu usage can't show in the notification area
+[117976] Option menu Its a good apps before i upgraded my software it worked well on 5.1.1 after upgraded to 6.0.1 the option menu cant open please fix it
+[125983] It would've been five stars but the new update doesn't let me download audio
+[103520] wth can someone tell me how to put the pictures in the boxs plz tell me how to put it
+[260450] Fyn.... Not so cool....needs more space....its space shud be minimised
+[172881] Insufficient items to beat the boss Goo. It's like you buffed Goo x10 are u f$&#@ mad fam??? You have like a 10% chance of starting a game where you'll beat the Goo
+[106935] Rotation Hate having to rotate my screen for wide tables. Should be able to have a horizontal scroll.
+[76878] Shit Updates without permission sucks up memory and completely useless
+[249960] Annoying error ""please update google play services"" to run this app
+[60732] player is good but in artist justin bieber photo is not good i uninsatled it pls see this problem then i will re-download ..
+[171458] One of the best cameras around loved the extent of manual control that existed. All was good but the shutter sound is very Annoying... Please bring back the options to turn it off. Thank you
+[281823] parah bro.... setelah ganti hp baru instal ulang app ternyata acount 2fa saya di hp sebelumnya hilang semua....
+[116577] Great tool Works as described intuitive reliable helps me a lot every month :-).
+[167663] The placement of the stars is backwards help
+[168030] Tried this app and it said my settings were off so I turned ALL of them on and it still didn't work. Also still has a hold of some of my mb storage even after deletion.
+[30231] Eats battery when not active If I have another wallpaper active since before my last reboot and your LWP is my top battery hog you get uninstalled. End of story.
+[153345] Where's the call service u saying about it in the newest version ?!
+[5973] Impossible. Even if you make a line across the board first you don't win then the computer wins the next move.
+[37491] Interface dated My only real compliant is that the interface is straight out of '05...
+[46090] Extremely High CPU Load ! this app is very good but I think there's a problem with it .I have Android 7.1.1 and CPU load is 95-100% always when this app is opened . bug ?
+[40294] Incorrect The information for MH4U in this application is WRONG
+[147602] y it is giving same update again and again.four times a day.super slow app.
+[175928] Very bad but also consume more space
+[99175] The new upgrade made this a so-so app. I used to be able to click on the """"""""eye"""""""" button to call back read articles instantly. Now it's a check button and marks everything as read. So when I tried to bring up read pieces with it? Boom - everything's now marked read and the undo function doesn't work. Oh and you can't search for feeds anymore - all ERROR.""
+[280536] Fix moving to new phone Impossible to use when you move to new phone. Now am locked out of all my accounts yet I can access Google and my email is logged in on the same phone I installed the app. How on earth are you supposed to use this rubbish when you lose your phone?
+[171815] Because first of all i only have a few Apps so i have to Delete All apps
+[180172] Installation ishectic Takes too much time toinstal
+[166793] Big lockup for small app Locked my S4 up hard during first 3 minutes of use. Had to pull battery to reset. Didn't know my phone could be locked up like that.
+[134423] Add a feature to add your own books/publish book options like the webpage But I like it
+[10740] How iam find my ip adress
+[169566] (Problem) Flash as focus assist. I could not find an option to stop the flash from being used as a focus assist. (moderately annoying) But overall a very solid camera app.
+[279163] Failure After latest update emails won't load and you can't download attachments.
+[14821] Good The seventh octave of the piano is not displayed.
+[215085] This is great idea but need more fast updating all apps ok
+[280119] Dark theme is back! Thank you for bringing dark theme back you can even rearrange accounts now by long pressing on the account you want to move and then dragging that account from the left hand side of the screen to a new order placement. I'm personally not a huge fan of the new font in the app but at least dark mode is back.
+[102875] Its AMAZING! One problem... I don't know how to make multiple spaces so I can have different scenes.
+[120715] Great but New York Times puzzles still do not download Great for puzzles but NYT puzzles still do not work and haven't worked for maybe a year. Very occasionally it will download a """"""""""""""""New York Times Classic"""""""""""""""" puzzle.""
+[22902] Used to be better Too many errors
+[45965] L desa Its good but bor…..…
+[142250] So-so Don't count too much on security! This app was once secure but now with Signal and it's encryption technology which followed by WhatsApp and Allo Telegram can not advertise it's as secure in no damn way.
+[133647] It's basic and to the point which is exactly what I was looking for. Many of the other apps on the Playstore come with a variety of options that I myself just don't need. It's simple easy to use very effective and hasn't failed me yet! Overall I definitely think I would recommend it to anyone looking to take some of the strain off their eyes at night from the overwhelming brightness of your screen(s). My only suggestion would be to find a way to somehow also dim down the navigation buttons (back arrow and menu.. ). Oftentimes it's actually those that are the brightest. Just a thought!
+[181465] I love Google play service New Google I love Google service
+[153327] No voice call enabled on my phone after updating.
+[793] Doesn't work on the LG G3 Nice looking app but it just doesn't work
+[131111] I like it I used it for fun in the party
+[135028] Not multi functional Just for friendly chats
+[278648] K9 Perhaps its me but can't get my gmail account set up here. Tried several times.
+[157620] Slider for shutoff Rather than the slider for the timer I would like to be able to set the time by entering it manually or have it set by the chapter duration. I will re rate this app if something like that is implemented.
+[234337] Useless app Time waste memory waste and battery waste app
+[20808] Cannot use Facebook messenger - no functionality over adding a shortcut to m.facebook to homescreen
+[148726] Waiting for code it doesn't ask to access to storage any way code has been received. By default why groups are there in main window. And file upload very slow as compared to other clients. Add audio and video calling.
+[88385] Works awesome S5 Galaxy 5.1.1 Developer had solution for socks port issue not connecting within a couple hours and an update within the day.. Nice
+[27202] If there was some kind of security... I love the app. I've been using it for 2 years now maybe. What really ruins it for me is that I can't protect my phone. I'd love it to have a simple PIN feature.
+[278337] Still can't save attachments to SD card Since Android L all my apps EXCEPT K9 can save to the SD card. That's why I use Android. Strange that the """"""""""""""""best"""""""""""""""" email client cannot.""
+[54337] Very very slow Always be not fast
+[170632] Good camera but a bit slow and... As I said a bit slow to take pics. Also I can't find any way to save pics and videos on the SD card only on internal memory.
+[1085] All lost after factory reset Restore didn't work. No possibly to backup database to google account.handy if you need a chocolate tea pot.
+[35845] Not support to RED Mi This application is not support to Red Mi 2 prime. (' ')
+[58819] Its good but not for rar files
+[25498] Great app! Would be great if you can add support for apache password protected files
+[93454] Really really hated this app! This App is not working in my device so i hope you will fix it so tha i will rate it 5 stars
+[66069] Demanding access to my bookmarks AND browsing history to see what private pages I have been seeing put this app right up there with intrusive spyware. Disgusting.
+[27970] Very good app Nyc material design simple minimalistic bt passcode option would be good............
+[127469] Its good but has stopped working would be good if it can be fixed
+[127661] It likes to take my music away
+[105068] How can I access the older versions. I love the spoken articles feature in them. No longer accessible in these newer versions
+[129394] Does not have Ozzy's warning the pusher man or black Betty.Spotify better!!
+[19704] Crashes upon opening private messages. Other than that it is good.
+[14557] Adblock Ap says it has addon for addblock but unfortunately it doesn't work at all
+[176957] Soo bad for one week. Bad network disconnected
+[15701] Uninstall ! uninstall ! Most boring app ever ??
+[110489] Finding difficulty in setting up the application. Downloaded it but needs Telnet i cant find a website on Google to download it Please help
+[208672] Return my phones space This app takes so many space.please make it too short.
+[117930] Why is it not working Its just not starting its loading from previous 10 min
+[19829] Works but messenger stopped working Haven't had a problem until this week when it would crash whenever I looked at who messaged me.
+[67469] It does the job very well.
+[100551] It's crashing on Android 7 when I try to browse folders
+[27279] Doesn't work Now I can't uninstall it!
+[64493] Great idea no support It's been forever since I've seen an update for this app. At the very least I'd have expected them to fix the bug where it the app crashes every time i start my phone (Galaxy S3)
+[875] Excellent Widget Galaxy S4 I installed the widget and it appears to be working. Shows 1900 mah which is close to the 2000 from my charger. Unplugged showing 460. Not sure if accurate as my phone is a Samsung. Is this still a problem? Suggestion: Have the current show positive and negative.

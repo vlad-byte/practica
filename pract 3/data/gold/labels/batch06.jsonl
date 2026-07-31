@@ -1,0 +1,30 @@
+{"gold_id": 151, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Photo posting not possible in the wrapper; user asks for a workaround."}
+{"gold_id": 152, "component": "logic", "quality": "functional", "severity": 1, "rationale": "App adds no value over the mobile site — perceived lack of native functionality."}
+{"gold_id": 153, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 154, "component": "none", "quality": "reliability", "severity": 1, "rationale": "Vague 'not working well' without specifics."}
+{"gold_id": 155, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise with emojis."}
+{"gold_id": 156, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature requests: art source integration, shorter rotation intervals, style-based selection."}
+{"gold_id": 157, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Video recording comes out too dark to use while stock camera is fine — capture pipeline defect."}
+{"gold_id": 158, "component": "auth", "quality": "reliability", "severity": 3, "rationale": "After update the authenticator locked the user out of everything — critical access failure."}
+{"gold_id": 159, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 160, "component": "none", "quality": "none", "severity": 0, "rationale": "Neutral description, no problem stated."}
+{"gold_id": 161, "component": "none", "quality": "reliability", "severity": 1, "rationale": "Vague 'messes up sometimes' without specifics."}
+{"gold_id": 162, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Feature request: multi-window support; otherwise praises the UI."}
+{"gold_id": 163, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Excessive ads, constant crashes and search returns nothing — app effectively unusable."}
+{"gold_id": 164, "component": "network", "quality": "portability", "severity": 3, "rationale": "Never worked with S6 Edge — cannot discover the phone at all, device-specific incompatibility."}
+{"gold_id": 165, "component": "data", "quality": "reliability", "severity": 3, "rationale": "Move/copy to SD card always fails with an error — the app's single purpose is broken."}
+{"gold_id": 166, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Catalog lacks many artists / older songs — content coverage gap."}
+{"gold_id": 167, "component": "system", "quality": "portability", "severity": 1, "rationale": "Historically crashed at startup on Marshmallow (since fixed) — OS-version regression."}
+{"gold_id": 168, "component": "none", "quality": "none", "severity": 0, "rationale": "Nostalgic praise; no actionable problem."}
+{"gold_id": 169, "component": "data", "quality": "reliability", "severity": 2, "rationale": "Books stored on the phone disappear from the library after updates and must be re-downloaded."}
+{"gold_id": 170, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Games open only once; returning to a game kicks the user out — resume flow broken."}
+{"gold_id": 171, "component": "data", "quality": "reliability", "severity": 2, "rationale": "Pressing back deleted all puzzle progress on GS6 — unexpected data loss."}
+{"gold_id": 172, "component": "none", "quality": "none", "severity": 0, "rationale": "Curious question about measurement compensation; app praised, no problem."}
+{"gold_id": 173, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 174, "component": "ui", "quality": "usability", "severity": 2, "rationale": "Intrusive ads pushing a paid version inside a preinstalled dialer — aggressive monetization ruins usage."}
+{"gold_id": 175, "component": "data", "quality": "functional", "severity": 2, "rationale": "No cloud backup (Dropbox/Drive) and the user already lost data when switching phones."}
+{"gold_id": 176, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Game content incomplete though enjoyable — content gap."}
+{"gold_id": 177, "component": "ui", "quality": "usability", "severity": 1, "rationale": "User cannot figure out how to reorder songs in the playlist."}
+{"gold_id": 178, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure rant without any specific problem — no actionable content."}
+{"gold_id": 179, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 180, "component": "system", "quality": "performance", "severity": 2, "rationale": "Frequent updates consume a lot of internal storage — resource consumption complaint."}

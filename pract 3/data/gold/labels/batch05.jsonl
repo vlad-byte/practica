@@ -1,0 +1,30 @@
+{"gold_id": 121, "component": "logic", "quality": "security", "severity": 1, "rationale": "Complaint about culturally offensive sticker content — content governance concern (duplicate theme of #89)."}
+{"gold_id": 122, "component": "none", "quality": "none", "severity": 0, "rationale": "Status note that icons work on CM 12.1, no problem."}
+{"gold_id": 123, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: shortcut for setting multiple winners when logging co-op plays."}
+{"gold_id": 124, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Settings are confusing although the app works fine."}
+{"gold_id": 125, "component": "system", "quality": "security", "severity": 2, "rationale": "Questions why the app requests permissions to read personal info such as payment data — over-permissioning."}
+{"gold_id": 126, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 127, "component": "ui", "quality": "usability", "severity": 2, "rationale": "Strong rejection of the home-screen cards design; led to uninstalling the app."}
+{"gold_id": 128, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Front camera photos come out blurry with green/yellow pixel artifacts; app also lagged the phone."}
+{"gold_id": 129, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: back up WhatsApp messages in addition to SMS/call log."}
+{"gold_id": 130, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 131, "component": "none", "quality": "none", "severity": 0, "rationale": "Off-topic Twitter spam, noise."}
+{"gold_id": 132, "component": "data", "quality": "reliability", "severity": 2, "rationale": "Automatic SMS/call-log backup does not run on Marshmallow / OnePlus 3 — scheduled backup fails."}
+{"gold_id": 133, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Cannot change the color assigned to a calendar in the widget — missing customization; occasional reinstall needed to update."}
+{"gold_id": 134, "component": "network", "quality": "reliability", "severity": 2, "rationale": "Every few days the app hangs on 'waiting for network' — connection state recovery fails."}
+{"gold_id": 135, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 136, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Screen reader suddenly stops working while using Facebook and requires a phone restart."}
+{"gold_id": 137, "component": "none", "quality": "none", "severity": 0, "rationale": "Incoherent words, noise."}
+{"gold_id": 138, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Requests sent/delivered/seen message status indicators — perceived missing feature."}
+{"gold_id": 139, "component": "data", "quality": "performance", "severity": 1, "rationale": "Moving images between folders takes very long — slow file operations in an otherwise good app."}
+{"gold_id": 140, "component": "none", "quality": "usability", "severity": 1, "rationale": "App perceived as confusing, user gave up — vague usability complaint."}
+{"gold_id": 141, "component": "data", "quality": "reliability", "severity": 2, "rationale": "Encrypted file edits fail to save when exiting the editor (OI Safe integration) — edit loss."}
+{"gold_id": 142, "component": "none", "quality": "none", "severity": 0, "rationale": "Unclear fragment, noise."}
+{"gold_id": 143, "component": "none", "quality": "none", "severity": 0, "rationale": "Off-topic question, not about software quality."}
+{"gold_id": 144, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Game balance complaint: overweight equipment is useless, difficulty reduces fun — design issue."}
+{"gold_id": 145, "component": "none", "quality": "reliability", "severity": 1, "rationale": "Reports 'a lot of bugs' without specifics while still preferring the app."}
+{"gold_id": 146, "component": "system", "quality": "reliability", "severity": 2, "rationale": "Play Services update does not work at all on Galaxy J1 — update mechanism failure."}
+{"gold_id": 147, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: slow-motion video support in gallery."}
+{"gold_id": 148, "component": "data", "quality": "reliability", "severity": 3, "rationale": "Local draft lost hours of work with no restore option — critical data loss."}
+{"gold_id": 149, "component": "none", "quality": "usability", "severity": 1, "rationale": "App perceived as confusing and useless bloatware — vague dissatisfaction."}
+{"gold_id": 150, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Requests deleting messages one-by-one and in bulk — missing message management options."}

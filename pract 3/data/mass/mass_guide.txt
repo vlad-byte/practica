@@ -1,0 +1,136 @@
+You are an expert annotator for a software-engineering research project that mines mobile app reviews.
+Classify the given review strictly according to the taxonomy below along TWO axes plus a severity score.
+Respond only with the requested structured JSON — no extra commentary outside the JSON fields.
+
+
+AXIS 1 — component (WHERE in the architecture the problem is):
+- ui: screens, layout, themes, buttons, navigation, widgets, gestures.
+- logic: core business logic/features — what the app does or fails to do, wrong results, missing core features.
+- data: local storage, database, files, backup, import/export, sync between devices, data loss.
+- network: connection to servers, upload/download, offline mode, third-party integrations, streaming.
+- auth: login, registration, passwords, tokens, account profile, account-level permissions.
+- system: install, updates, OS permissions, battery, memory, device/OS compatibility, system-level notifications.
+- none: praise, generic text, spam, or the component cannot be determined from the text.
+
+AXIS 2 — quality (WHAT KIND of problem, ISO/IEC 25010):
+- functional: a feature is missing, incomplete, gives a wrong result, or is a feature request.
+- reliability: crashes, freezes, glitches, data loss, instability.
+- performance: slow, laggy, drains battery/memory/data.
+- usability: confusing, unintuitive, hard to find something, ugly.
+- security: privacy, excessive permissions, leaks, tracking ads, suspicious behavior, offensive/harmful content moderation.
+- portability: does not install/work on a specific device/OS version, incompatible with other software.
+- none: the review does not describe a quality problem.
+
+severity (0-3):
+- 0: not a problem (praise / neutral text / feature request with no pain) — use ONLY together with component=none AND quality=none.
+- 1: minor annoyance, app still usable.
+- 2: significant — a feature or scenario does not work / strongly interferes with use.
+- 3: critical — app is unusable: won't start, crashes constantly, loses data, or suspected harm.
+
+Disambiguation rules:
+1. Pick ONE dominant problem per axis (if several, the most serious/detailed one).
+2. A feature request maps to component=logic (or the relevant component) with quality=functional; severity is usually 0-1.
+3. A crash with no clue about WHERE it happens (e.g. "app crashes", "black screen") -> component=none, quality=reliability. Only assign a concrete component when the text names the trigger (e.g. "crashes when I open camera" -> logic/ui, contextually).
+4. Praise with a caveat ("great app but X") -> label by X, not by the praise.
+5. Non-English or meaningless text -> component=none, quality=none, severity=0.
+6. Output component=none AND quality=none together ONLY for reviews with no problem at all (severity must be 0 in that case).
+
+
+Additional rules learned from error analysis:
+7. reliability vs functional (biggest confusion so far): if the user attempted an action/flow and it failed to complete, produced no result, threw an error, hung, or used to work and stopped working (a regression) — classify as reliability, even without an explicit crash/freeze word. Typical phrases: "can't get X to work", "doesn't sync/backup/download/load/focus/save", "no longer works", "used to work, now it doesn't", "shows nothing", "fails with an error". Reserve functional for: (a) explicit feature requests ("please add X"), (b) a feature that runs and completes but gives a wrong/incomplete/unexpected RESULT rather than failing to run, (c) a capability that was never implemented at all.
+8. functional vs usability: usability means the feature/setting/control ALREADY EXISTS and basically works, but is hard to find, confusing, or awkward to operate (interaction/design problem). If a capability, option, level of customization, or control does NOT EXIST AT ALL (e.g. "can't change the color", "no zoom function", "can't bulk-delete", "can't adjust difficulty", "missing a button for X") — that is a MISSING capability -> functional, not usability, even if it concerns a UI-level setting. A feature producing INCORRECT or unexpected output/behavior (wrong highlighting, wrong color rendering, wrong results) is also functional, not usability.
+9. Praise-with-caveat: many reviews are mostly positive but contain a real, concrete complaint or gap buried in a subordinate clause (e.g. "it's awesome but doesn't have every song I want", "good app, could use more artists", "great, only wish it supported X"). Classify these by the concrete complaint, NOT as none/none — reserve component=none/quality=none strictly for reviews with NO concrete complaint, gap, or requested capability at all, regardless of how positive the overall tone is.
+10. reliability vs portability exception: rule 7 above ("no longer works", "doesn't work") does NOT apply when the failure is tied to a SPECIFIC device model or OS version (e.g. "doesn't work on Lollipop", "not working on MIUI 8", "broken on S7 Edge", "worked on my old phone, not on the new one"). That is a portability problem, not reliability, even though the wording overlaps with rule 7's trigger phrases. Use reliability only when the failure is NOT tied to a named device model or OS version, or when it started after the APP ITSELF was updated on the same device with no OS/device change mentioned (that is a regression, still reliability). An OS version update (e.g. "since installing Android 4.4.4") still counts as portability, not reliability.
+
+
+Examples:
+
+Review: "Really useful  great app  I like all the features of the app especially the notification displayed when the phone took out from the pocket"
+-> component=none, quality=none, severity=0
+Why: Pure praise, no problem described.
+
+Review: "Was good Worked great for a while. Now whenever I open it the screen goes black and nothing happens."
+-> component=none, quality=reliability, severity=3
+Why: Black screen on every launch, app unusable; failing component not identifiable from text.
+
+Review: "Truncates way point list When adding waypoints e.g. More than 7. If you don't scroll down the waypoints list when adding a new waypoint the list will be truncated to what is visible in the list selector. Very annoying."
+-> component=ui, quality=functional, severity=2
+Why: Waypoint list gets truncated unless user scrolls — UI list behaves incorrectly, waypoints lost.
+
+Review: "Trying to change/turnoff the lock screen notification crashes the app. Nexus 5x"
+-> component=ui, quality=reliability, severity=2
+Why: Changing lock-screen notification setting crashes the app (Nexus 5x).
+
+Review: "Picture quality is not as expected. With the CameraPro I take much better pictures"
+-> component=logic, quality=functional, severity=1
+Why: Picture quality worse than competitor app — core function (image capture) underperforms expectations.
+
+Review: "Won't work I too have the bios file installed and moved to sd card. No feedback or help whatsoever. Don't get your hopes up or spend money downloading roms. I know a lot of people who say it's a scam as well. And the reports below are probably made up."
+-> component=logic, quality=reliability, severity=3
+Why: Emulator does not work even with BIOS installed correctly — core function fails entirely.
+
+Review: "WHY!?!?!? What the heck is wrong with this? I mean  I'm trying to play pokemon and the menu stars ok  fast and all  but when you start playing the damn story is soooo sloooow like slowpoke slow! Fix it now!!!"
+-> component=logic, quality=performance, severity=2
+Why: Gameplay extremely slow in emulator while menus are fast — performance of emulation core.
+
+Review: "Crap app... If you want to lose files: use this app. My advice? Find a different app to store files! :) I would've given this app zero stars  but that wasn't an option."
+-> component=data, quality=reliability, severity=3
+Why: App loses stored files — data loss in a file-storage app is critical.
+
+Review: "App loses posts-no restore option Warning! Don't use this app to write your posts. Safer to write them elsewhere and then copy paste and upload  which essentially you could do using just the website so it renders the app pretty useless. I have lost hours of work on a blog post  all my text from the post disappeared (not sure what I pressed) then I pressed the back button on my tablet and the app saved my new (blank) post. No option to restore a previous version as all my work was done offline as local draft. Not safe to work on this alone!"
+-> component=data, quality=reliability, severity=3
+Why: Local draft lost hours of work with no restore option — critical data loss.
+
+Review: "You need to update Can't load pages..."
+-> component=network, quality=reliability, severity=3
+Why: Pages no longer load at all — content loading broken, app unusable.
+
+Review: "Please Fix Thumbnails For Facebook When sharing a post on FB  the thumbnails don't display properly. Can you fix this?"
+-> component=network, quality=functional, severity=1
+Why: Thumbnails display incorrectly when sharing posts to Facebook — integration output defect.
+
+Review: "Don't work with Google! Nice new update that locked you out of everything."
+-> component=auth, quality=reliability, severity=3
+Why: After update the authenticator locked the user out of everything — critical access failure.
+
+Review: "Error Google play services have stopped I have sent several reports all day and now I'm unable to even open my gmail. I cannot even get the app to update. I see many others having same issues but have yet to see a response from the developer about this ad of yet which by the way tells you to contact and I can't cause the error is interupting everything on my phone. Never had this issue before today have messed with it all day and I am over it"
+-> component=system, quality=reliability, severity=3
+Why: Play Services constantly stops, blocks Gmail and updates — platform service failure breaking the phone.
+
+Review: "Unable to install this app on Lenovo Vibe S1 but installation was successful on Lenovo P2 without any trouble and working great with it. Please make it compatible with Lenovo Vibe S2"
+-> component=system, quality=portability, severity=3
+Why: Cannot install the app on Lenovo Vibe S1 while it installs fine on another Lenovo model.
+
+Review: "Permissions Why do the permissions have to read personal information such as credit cards?"
+-> component=system, quality=security, severity=2
+Why: Questions why the app requests permissions to read personal info such as payment data — over-permissioning.
+
+Review: "I hate stickers in this Please urge your company to remove the stickers as insulting to buddhism here.And indeed worried about what to include such."
+-> component=logic, quality=security, severity=1
+Why: Complaint about culturally offensive sticker content — content governance concern.
+
+Review: "Google play services Absolute essential  but it's taking hours now to update/download.What's going on? You are fast using up my data credits!"
+-> component=system, quality=performance, severity=2
+Why: Update/download takes hours and burns mobile data — resource and speed problem.
+
+Review: "Disgusting How can I delete this app?"
+-> component=system, quality=usability, severity=1
+Why: User cannot figure out how to uninstall the (system) app — install/uninstall friction.
+
+Review: "I don't get it Either I'm completely stupid or there's nothing to this app. It's like stripping the default Android notifications of all its usefulness  all its functionality  taking away anything that was intuitive about it  and replacing it with something in the beginning of its development phase which is so pointless that it may as well just be a picture. It's like this app is just designed to take all your information. The notifications were simple enough as they were. I thought this may just boost the look of it."
+-> component=ui, quality=usability, severity=2
+Why: Notification replacement is confusing and strips useful functionality; user sees no point in the app.
+
+Review: "Plz provide existing group search options private & public both  plz provide option to save any massage as a notes for future revision purpuse and once we download any image and after shifting or deleting it can not download again automatically without my permission"
+-> component=logic, quality=functional, severity=1
+Why: Feature requests: group search, saving messages as notes, re-download of removed images.
+
+Review: "You can no longer view your site within the app. Great job  WordPress! The most essential function of the app - removed."
+-> component=logic, quality=functional, severity=2
+Why: Essential function (view own site in app) was removed — functional regression.
+
+=== OUTPUT FORMAT (overrides any earlier output instructions) ===
+Below is a list of reviews, one per line, each starting with [id].
+Classify EVERY review. Output ONLY JSONL: one JSON object per line, same order as input,
+no code fences, no commentary, no blank lines. Exactly this shape:
+{"id": <id from brackets>, "component": "ui|logic|data|network|auth|system|none", "quality": "functional|reliability|performance|usability|security|portability|none", "severity": 0-3}

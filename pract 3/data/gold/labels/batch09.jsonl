@@ -1,0 +1,30 @@
+{"gold_id": 241, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 242, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: a default unblur setting for wallpapers."}
+{"gold_id": 243, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Search only finds old songs, new ones missing — catalog coverage gap."}
+{"gold_id": 244, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Dark theme removed and app-lock password still missing — removed/missing features in a security app."}
+{"gold_id": 245, "component": "none", "quality": "none", "severity": 0, "rationale": "Neutral/mildly positive, no problem."}
+{"gold_id": 246, "component": "network", "quality": "reliability", "severity": 3, "rationale": "Since the new update downloads no longer work — core function broken by regression."}
+{"gold_id": 247, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 248, "component": "none", "quality": "reliability", "severity": 1, "rationale": "Previously frequent crashes now occur only occasionally — residual instability in praised app."}
+{"gold_id": 249, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Wants more artists in the catalog — content coverage gap."}
+{"gold_id": 250, "component": "system", "quality": "reliability", "severity": 2, "rationale": "App fails to install on the phone."}
+{"gold_id": 251, "component": "ui", "quality": "functional", "severity": 2, "rationale": "Clue boxes render far too zoomed-in to play and the clue size option has no effect — regression."}
+{"gold_id": 252, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Scanner no longer focuses so codes cannot be scanned — core function regression."}
+{"gold_id": 253, "component": "data", "quality": "functional", "severity": 1, "rationale": "Auto-download re-downloads pictures the user already deleted — no exclusion of deleted media."}
+{"gold_id": 254, "component": "system", "quality": "usability", "severity": 1, "rationale": "Preinstalled app cannot be removed; user does not want it."}
+{"gold_id": 255, "component": "system", "quality": "portability", "severity": 2, "rationale": "No proper Android 6/7 support: database and key file not found, database cannot be updated after phone upgrade."}
+{"gold_id": 256, "component": "logic", "quality": "performance", "severity": 2, "rationale": "Emulator lags heavily with bad FPS across multiple users' devices."}
+{"gold_id": 257, "component": "system", "quality": "usability", "severity": 1, "rationale": "Screen reader useless to a deaf user yet cannot be removed from the device."}
+{"gold_id": 258, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Keeps crashing before the game even starts — emulator unusable."}
+{"gold_id": 259, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Feature request: scroll view reading mode."}
+{"gold_id": 260, "component": "system", "quality": "reliability", "severity": 3, "rationale": "App not working; complains about background service needing to run in foreground — service startup failure."}
+{"gold_id": 261, "component": "system", "quality": "portability", "severity": 2, "rationale": "Widget does not show on Galaxy Note 4 with S-View cover; also missing data items and no text size adjustment."}
+{"gold_id": 262, "component": "system", "quality": "reliability", "severity": 2, "rationale": "App starts by itself at random times on Nexus 6P; reinstall does not help — unwanted autostart."}
+{"gold_id": 263, "component": "none", "quality": "none", "severity": 0, "rationale": "Praise letter to the vendor, no problem."}
+{"gold_id": 264, "component": "none", "quality": "none", "severity": 0, "rationale": "Asks where to download game ROMs — not a software quality issue."}
+{"gold_id": 265, "component": "system", "quality": "usability", "severity": 2, "rationale": "Notifications cannot be turned off, user feels harassed and uninstalls."}
+{"gold_id": 266, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: show folder sizes in the file manager."}
+{"gold_id": 267, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 268, "component": "network", "quality": "functional", "severity": 1, "rationale": "Thumbnails display incorrectly when sharing posts to Facebook — integration output defect."}
+{"gold_id": 269, "component": "none", "quality": "none", "severity": 0, "rationale": "Off-topic comment, noise."}
+{"gold_id": 270, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Typing experience on the tablet is mediocre — vague input quality complaint."}

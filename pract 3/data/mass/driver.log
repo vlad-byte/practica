@@ -1,0 +1,498 @@
+17:43:51 старт: всего батчей 225, к обработке 225
+17:46:25 accepted: batch_0002 (120/120)
+17:46:46 accepted: batch_0003 (120/120)
+17:46:50 accepted: batch_0001 (120/120)
+17:47:16 accepted: batch_0004 (120/120)
+17:49:31 accepted: batch_0006 (120/120)
+17:49:37 retry: batch_0005 (0/120 valid, attempt 1)
+17:50:44 accepted: batch_0007 (120/120)
+17:51:46 accepted: batch_0008 (117/120)
+17:52:52 accepted: batch_0009 (120/120)
+17:53:20 accepted: batch_0010 (120/120)
+17:54:07 accepted: batch_0011 (119/120)
+17:55:01 accepted: batch_0012 (120/120)
+17:55:01 прогресс: 11/225 батчей готово
+17:57:32 accepted: batch_0005 (120/120)
+17:57:35 accepted: batch_0013 (120/120)
+17:57:55 accepted: batch_0014 (120/120)
+17:58:00 accepted: batch_0015 (120/120)
+18:00:17 accepted: batch_0017 (120/120)
+18:00:18 retry: batch_0016 (0/120 valid, attempt 1)
+18:00:20 accepted: batch_0018 (120/120)
+18:00:50 accepted: batch_0019 (120/120)
+18:03:01 accepted: batch_0023 (120/120)
+18:03:20 accepted: batch_0022 (120/120)
+18:04:01 accepted: batch_0021 (120/120)
+18:05:43 accepted: batch_0020 (120/120)
+18:05:43 прогресс: 22/225 батчей готово
+18:08:15 accepted: batch_0016 (120/120)
+18:08:28 accepted: batch_0024 (120/120)
+18:08:36 accepted: batch_0025 (120/120)
+18:08:39 accepted: batch_0026 (120/120)
+18:11:06 retry: batch_0030 (0/120 valid, attempt 1)
+18:11:08 accepted: batch_0028 (120/120)
+18:11:14 accepted: batch_0027 (120/120)
+18:12:19 accepted: batch_0029 (120/120)
+18:13:28 accepted: batch_0032 (120/120)
+18:13:36 accepted: batch_0031 (120/120)
+18:14:28 accepted: batch_0034 (120/120)
+18:15:01 accepted: batch_0033 (120/120)
+18:15:01 прогресс: 33/225 батчей готово
+18:17:30 accepted: batch_0035 (120/120)
+18:17:43 accepted: batch_0030 (120/120)
+18:17:57 accepted: batch_0037 (120/120)
+18:18:38 accepted: batch_0036 (120/120)
+18:20:24 accepted: batch_0038 (120/120)
+18:20:57 accepted: batch_0040 (120/120)
+18:21:19 accepted: batch_0041 (120/120)
+18:21:35 accepted: batch_0039 (120/120)
+18:22:54 accepted: batch_0042 (120/120)
+18:23:49 accepted: batch_0043 (120/120)
+18:24:18 accepted: batch_0045 (120/120)
+18:25:05 accepted: batch_0044 (120/120)
+18:25:05 прогресс: 45/225 батчей готово
+18:25:09 cli_error: batch_0049
+18:25:09 cli_error: batch_0046
+18:25:09 cli_error: batch_0048
+18:25:09 cli_error: batch_0047
+18:25:13 cli_error: batch_0053
+18:25:13 cli_error: batch_0052
+18:25:13 cli_error: batch_0051
+18:25:14 cli_error: batch_0050
+18:25:16 cli_error: batch_0054
+18:25:16 cli_error: batch_0056
+18:25:18 cli_error: batch_0057
+18:25:19 cli_error: batch_0055
+18:25:19 прогресс: 45/225 батчей готово
+18:25:19 похоже на лимит (все вызовы упали) — сплю 20 мин (1/40)
+18:45:23 cli_error: batch_0048
+18:45:23 cli_error: batch_0047
+18:45:23 cli_error: batch_0046
+18:45:24 cli_error: batch_0049
+18:45:26 cli_error: batch_0052
+18:45:27 cli_error: batch_0051
+18:45:27 cli_error: batch_0050
+18:45:28 cli_error: batch_0053
+18:45:29 cli_error: batch_0054
+18:45:30 cli_error: batch_0055
+18:45:30 cli_error: batch_0056
+18:45:31 cli_error: batch_0057
+18:45:31 прогресс: 45/225 батчей готово
+18:45:31 похоже на лимит (все вызовы упали) — сплю 20 мин (2/40)
+19:05:35 cli_error: batch_0047
+19:05:35 cli_error: batch_0046
+19:05:35 cli_error: batch_0048
+19:05:35 cli_error: batch_0049
+19:05:38 cli_error: batch_0050
+19:05:38 cli_error: batch_0051
+19:05:38 cli_error: batch_0052
+19:05:38 cli_error: batch_0053
+19:05:42 cli_error: batch_0057
+19:05:42 cli_error: batch_0056
+19:05:42 cli_error: batch_0054
+19:05:42 cli_error: batch_0055
+19:05:42 прогресс: 45/225 батчей готово
+19:05:42 похоже на лимит (все вызовы упали) — сплю 20 мин (3/40)
+19:25:46 cli_error: batch_0046
+19:25:46 cli_error: batch_0049
+19:25:46 cli_error: batch_0047
+19:25:47 cli_error: batch_0048
+19:25:49 cli_error: batch_0051
+19:25:50 cli_error: batch_0050
+19:25:50 cli_error: batch_0053
+19:25:50 cli_error: batch_0052
+19:25:52 cli_error: batch_0054
+19:25:53 cli_error: batch_0055
+19:25:53 cli_error: batch_0057
+19:25:53 cli_error: batch_0056
+19:25:53 прогресс: 45/225 батчей готово
+19:25:53 похоже на лимит (все вызовы упали) — сплю 20 мин (4/40)
+19:45:58 cli_error: batch_0047
+19:45:58 cli_error: batch_0048
+19:45:58 cli_error: batch_0046
+19:45:58 cli_error: batch_0049
+19:46:01 cli_error: batch_0050
+19:46:01 cli_error: batch_0051
+19:46:01 cli_error: batch_0053
+19:46:01 cli_error: batch_0052
+19:46:04 cli_error: batch_0055
+19:46:04 cli_error: batch_0054
+19:46:04 cli_error: batch_0056
+19:46:05 cli_error: batch_0057
+19:46:05 прогресс: 45/225 батчей готово
+19:46:05 похоже на лимит (все вызовы упали) — сплю 20 мин (5/40)
+20:06:09 cli_error: batch_0048
+20:06:09 cli_error: batch_0049
+20:06:09 cli_error: batch_0047
+20:06:10 cli_error: batch_0046
+20:06:13 cli_error: batch_0051
+20:06:13 cli_error: batch_0053
+20:06:13 cli_error: batch_0050
+20:06:13 cli_error: batch_0052
+20:06:16 cli_error: batch_0055
+20:06:16 cli_error: batch_0054
+20:06:16 cli_error: batch_0056
+20:06:16 cli_error: batch_0057
+20:06:16 прогресс: 45/225 батчей готово
+20:06:16 похоже на лимит (все вызовы упали) — сплю 20 мин (6/40)
+20:26:21 cli_error: batch_0049
+20:26:21 cli_error: batch_0047
+20:26:21 cli_error: batch_0046
+20:26:21 cli_error: batch_0048
+20:26:24 cli_error: batch_0051
+20:26:25 cli_error: batch_0050
+20:26:25 cli_error: batch_0053
+20:26:25 cli_error: batch_0052
+20:26:27 cli_error: batch_0054
+20:26:28 cli_error: batch_0055
+20:26:28 cli_error: batch_0056
+20:26:28 cli_error: batch_0057
+20:26:28 прогресс: 45/225 батчей готово
+20:26:28 похоже на лимит (все вызовы упали) — сплю 20 мин (7/40)
+20:46:33 cli_error: batch_0047
+20:46:33 cli_error: batch_0046
+20:46:33 cli_error: batch_0049
+20:46:33 cli_error: batch_0048
+20:46:36 cli_error: batch_0052
+20:46:36 cli_error: batch_0050
+20:46:36 cli_error: batch_0053
+20:46:37 cli_error: batch_0051
+20:46:39 cli_error: batch_0054
+20:46:40 cli_error: batch_0056
+20:46:40 cli_error: batch_0055
+20:46:41 cli_error: batch_0057
+20:46:41 прогресс: 45/225 батчей готово
+20:46:41 похоже на лимит (все вызовы упали) — сплю 20 мин (8/40)
+21:06:45 cli_error: batch_0046
+21:06:45 cli_error: batch_0047
+21:06:45 cli_error: batch_0048
+21:06:45 cli_error: batch_0049
+21:06:48 cli_error: batch_0050
+21:06:48 cli_error: batch_0051
+21:06:49 cli_error: batch_0052
+21:06:49 cli_error: batch_0053
+21:06:52 cli_error: batch_0055
+21:06:52 cli_error: batch_0054
+21:06:52 cli_error: batch_0056
+21:06:52 cli_error: batch_0057
+21:06:52 прогресс: 45/225 батчей готово
+21:06:52 похоже на лимит (все вызовы упали) — сплю 20 мин (9/40)
+21:26:57 cli_error: batch_0046
+21:26:57 cli_error: batch_0047
+21:26:57 cli_error: batch_0049
+21:26:57 cli_error: batch_0048
+21:27:00 cli_error: batch_0052
+21:27:01 cli_error: batch_0050
+21:27:01 cli_error: batch_0051
+21:27:01 cli_error: batch_0053
+21:27:04 cli_error: batch_0055
+21:27:04 cli_error: batch_0054
+21:27:04 cli_error: batch_0057
+21:27:04 cli_error: batch_0056
+21:27:04 прогресс: 45/225 батчей готово
+21:27:04 похоже на лимит (все вызовы упали) — сплю 20 мин (10/40)
+21:47:09 cli_error: batch_0046
+21:47:09 cli_error: batch_0049
+21:47:09 cli_error: batch_0048
+21:47:09 cli_error: batch_0047
+21:47:12 cli_error: batch_0050
+21:47:12 cli_error: batch_0051
+21:47:13 cli_error: batch_0052
+21:47:13 cli_error: batch_0053
+21:47:15 cli_error: batch_0054
+21:47:16 cli_error: batch_0055
+21:47:16 cli_error: batch_0057
+21:47:16 cli_error: batch_0056
+21:47:16 прогресс: 45/225 батчей готово
+21:47:16 похоже на лимит (все вызовы упали) — сплю 20 мин (11/40)
+22:07:21 cli_error: batch_0048
+22:07:21 cli_error: batch_0046
+22:07:21 cli_error: batch_0049
+22:07:21 cli_error: batch_0047
+22:07:24 cli_error: batch_0050
+22:07:24 cli_error: batch_0051
+22:07:25 cli_error: batch_0052
+22:07:25 cli_error: batch_0053
+22:07:27 cli_error: batch_0055
+22:07:28 cli_error: batch_0054
+22:07:29 cli_error: batch_0056
+22:07:29 cli_error: batch_0057
+22:07:29 прогресс: 45/225 батчей готово
+22:07:29 похоже на лимит (все вызовы упали) — сплю 20 мин (12/40)
+22:30:09 accepted: batch_0046 (120/120)
+22:30:20 accepted: batch_0049 (120/120)
+22:30:21 retry: batch_0047 (0/120 valid, attempt 1)
+22:31:04 accepted: batch_0048 (120/120)
+22:33:08 accepted: batch_0051 (120/120)
+22:33:34 accepted: batch_0052 (120/120)
+22:33:35 accepted: batch_0050 (120/120)
+22:33:54 accepted: batch_0053 (120/120)
+22:36:23 accepted: batch_0057 (120/120)
+22:36:33 accepted: batch_0056 (120/120)
+22:36:58 accepted: batch_0055 (120/120)
+22:37:06 accepted: batch_0054 (120/120)
+22:37:06 прогресс: 56/225 батчей готово
+22:39:34 accepted: batch_0058 (120/120)
+22:40:06 accepted: batch_0047 (120/120)
+22:40:24 accepted: batch_0059 (120/120)
+22:40:53 accepted: batch_0060 (120/120)
+22:43:08 accepted: batch_0061 (120/120)
+22:43:34 accepted: batch_0063 (120/120)
+22:43:50 accepted: batch_0064 (120/120)
+22:43:51 accepted: batch_0062 (119/120)
+22:45:55 accepted: batch_0065 (120/120)
+22:46:32 accepted: batch_0066 (120/120)
+22:46:37 accepted: batch_0067 (120/120)
+22:46:42 accepted: batch_0068 (120/120)
+22:46:42 прогресс: 68/225 батчей готово
+22:49:33 accepted: batch_0072 (120/120)
+22:50:05 accepted: batch_0071 (110/120)
+22:50:22 accepted: batch_0070 (116/120)
+22:50:32 accepted: batch_0069 (120/120)
+22:52:00 accepted: batch_0073 (120/120)
+22:53:32 accepted: batch_0074 (120/120)
+22:53:44 accepted: batch_0076 (120/120)
+22:53:54 accepted: batch_0075 (120/120)
+22:54:43 accepted: batch_0077 (120/120)
+22:56:52 accepted: batch_0078 (120/120)
+22:57:02 accepted: batch_0079 (120/120)
+22:57:09 accepted: batch_0080 (120/120)
+22:57:09 прогресс: 80/225 батчей готово
+23:00:19 accepted: batch_0084 (119/120)
+23:00:33 accepted: batch_0082 (120/120)
+23:01:06 accepted: batch_0083 (120/120)
+23:01:06 accepted: batch_0081 (120/120)
+23:03:27 accepted: batch_0085 (120/120)
+23:03:28 accepted: batch_0086 (120/120)
+23:04:24 accepted: batch_0088 (120/120)
+23:04:51 accepted: batch_0087 (120/120)
+23:06:20 accepted: batch_0090 (120/120)
+23:06:30 accepted: batch_0089 (120/120)
+23:07:30 accepted: batch_0092 (120/120)
+23:08:11 accepted: batch_0091 (120/120)
+23:08:11 прогресс: 92/225 батчей готово
+23:10:53 accepted: batch_0093 (120/120)
+23:11:19 accepted: batch_0095 (120/120)
+23:11:42 accepted: batch_0094 (120/120)
+23:11:55 accepted: batch_0096 (120/120)
+23:13:33 accepted: batch_0097 (120/120)
+23:13:43 accepted: batch_0098 (120/120)
+23:15:39 accepted: batch_0101 (120/120)
+23:15:40 accepted: batch_0100 (120/120)
+23:15:46 accepted: batch_0099 (120/120)
+23:16:37 accepted: batch_0102 (120/120)
+23:18:43 accepted: batch_0103 (120/120)
+23:18:44 accepted: batch_0104 (120/120)
+23:18:44 прогресс: 104/225 батчей готово
+23:21:10 accepted: batch_0108 (120/120)
+23:21:27 accepted: batch_0105 (120/120)
+23:21:43 accepted: batch_0107 (120/120)
+23:22:51 accepted: batch_0106 (120/120)
+23:24:09 accepted: batch_0109 (119/120)
+23:24:10 accepted: batch_0110 (120/120)
+23:24:33 accepted: batch_0111 (120/120)
+23:26:02 accepted: batch_0112 (120/120)
+23:27:13 accepted: batch_0113 (120/120)
+23:27:38 accepted: batch_0115 (120/120)
+23:27:57 accepted: batch_0114 (120/120)
+23:29:54 accepted: batch_0116 (120/120)
+23:29:54 прогресс: 116/225 батчей готово
+23:32:20 accepted: batch_0118 (120/120)
+23:32:24 accepted: batch_0119 (120/120)
+23:32:24 cli_error: batch_0121
+23:32:27 cli_error: batch_0123
+23:32:28 cli_error: batch_0122
+23:32:30 cli_error: batch_0124
+23:32:31 cli_error: batch_0125
+23:32:34 cli_error: batch_0126
+23:32:34 cli_error: batch_0127
+23:32:38 cli_error: batch_0128
+23:32:52 accepted: batch_0117 (120/120)
+01:12:09 cli_error: batch_0120
+01:12:09 прогресс: 119/225 батчей готово
+01:34:30 cli_error: batch_0121
+01:34:30 cli_error: batch_0123
+01:34:30 cli_error: batch_0122
+01:34:34 cli_error: batch_0126
+01:34:35 cli_error: batch_0124
+01:34:35 cli_error: batch_0125
+01:34:38 cli_error: batch_0128
+01:34:38 cli_error: batch_0127
+01:34:39 cli_error: batch_0129
+01:34:42 cli_error: batch_0130
+01:34:42 cli_error: batch_0131
+01:51:47 cli_error: batch_0120
+01:51:47 прогресс: 119/225 батчей готово
+01:51:47 похоже на лимит (все вызовы упали) — сплю 20 мин (1/40)
+04:02:37 старт: всего батчей 225, к обработке 106
+04:05:11 accepted: batch_0123 (120/120)
+04:05:18 accepted: batch_0120 (120/120)
+04:05:47 accepted: batch_0121 (120/120)
+04:06:13 accepted: batch_0122 (120/120)
+04:07:15 accepted: batch_0124 (120/120)
+04:08:35 accepted: batch_0125 (120/120)
+04:08:55 accepted: batch_0126 (120/120)
+04:09:42 accepted: batch_0127 (120/120)
+04:10:41 retry: batch_0128 (0/120 valid, attempt 1)
+04:11:09 accepted: batch_0129 (120/120)
+04:11:42 accepted: batch_0130 (120/120)
+04:12:36 accepted: batch_0131 (120/120)
+04:12:36 прогресс: 130/225 батчей готово
+04:15:29 accepted: batch_0133 (120/120)
+04:15:34 accepted: batch_0128 (120/120)
+04:15:39 accepted: batch_0134 (120/120)
+04:16:21 accepted: batch_0132 (120/120)
+04:18:25 accepted: batch_0137 (120/120)
+04:18:32 accepted: batch_0135 (120/120)
+04:18:46 accepted: batch_0136 (120/120)
+04:20:14 accepted: batch_0138 (120/120)
+04:21:24 accepted: batch_0140 (120/120)
+04:21:34 accepted: batch_0139 (120/120)
+04:22:39 accepted: batch_0141 (120/120)
+04:24:01 accepted: batch_0142 (120/120)
+04:24:01 прогресс: 142/225 батчей готово
+04:27:05 accepted: batch_0144 (120/120)
+04:27:31 accepted: batch_0145 (120/120)
+04:27:34 accepted: batch_0143 (120/120)
+04:27:39 accepted: batch_0146 (120/120)
+04:29:14 accepted: batch_0149 (120/120)
+04:29:32 accepted: batch_0147 (120/120)
+04:30:05 accepted: batch_0148 (120/120)
+04:32:54 accepted: batch_0153 (120/120)
+04:33:21 accepted: batch_0152 (120/120)
+04:33:26 accepted: batch_0150 (120/120)
+04:34:01 accepted: batch_0151 (120/120)
+04:36:04 accepted: batch_0154 (120/120)
+04:36:04 прогресс: 154/225 батчей готово
+04:38:33 accepted: batch_0156 (120/120)
+04:38:55 accepted: batch_0157 (120/120)
+04:39:09 accepted: batch_0158 (120/120)
+04:39:27 accepted: batch_0155 (120/120)
+04:41:33 accepted: batch_0160 (120/120)
+04:41:56 accepted: batch_0159 (119/120)
+04:42:04 accepted: batch_0161 (120/120)
+04:43:32 accepted: batch_0162 (120/120)
+04:44:53 accepted: batch_0164 (120/120)
+04:45:00 accepted: batch_0165 (120/120)
+04:45:07 accepted: batch_0163 (120/120)
+04:46:46 accepted: batch_0166 (120/120)
+04:46:46 прогресс: 166/225 батчей готово
+04:49:19 accepted: batch_0167 (120/120)
+04:49:55 accepted: batch_0169 (120/120)
+04:50:05 accepted: batch_0168 (120/120)
+04:50:12 accepted: batch_0170 (120/120)
+04:52:45 accepted: batch_0172 (120/120)
+04:52:48 accepted: batch_0174 (120/120)
+04:52:54 accepted: batch_0171 (120/120)
+04:54:05 accepted: batch_0173 (120/120)
+04:55:03 accepted: batch_0175 (120/120)
+04:55:41 retry: batch_0176 (0/120 valid, attempt 1)
+04:56:24 accepted: batch_0177 (120/120)
+04:56:53 accepted: batch_0178 (120/120)
+04:56:53 прогресс: 177/225 батчей готово
+04:56:56 cli_error: batch_0180 (rc=1)
+04:56:56 cli_error: batch_0176 (rc=1)
+04:56:56 cli_error: batch_0181 (rc=1)
+04:56:56 cli_error: batch_0179 (rc=1)
+04:57:00 cli_error: batch_0182 (rc=1)
+04:57:00 cli_error: batch_0183 (rc=1)
+04:57:00 cli_error: batch_0184 (rc=1)
+04:57:00 cli_error: batch_0185 (rc=1)
+04:57:03 cli_error: batch_0187 (rc=1)
+04:57:03 cli_error: batch_0188 (rc=1)
+04:57:03 cli_error: batch_0189 (rc=1)
+04:57:03 cli_error: batch_0186 (rc=1)
+04:57:03 прогресс: 177/225 батчей готово
+04:57:03 похоже на лимит — сплю 20 мин (1/120)
+05:17:08 похоже на лимит — сплю 20 мин (2/120)
+05:37:12 похоже на лимит — сплю 20 мин (3/120)
+05:57:20 похоже на лимит — сплю 20 мин (4/120)
+06:17:28 похоже на лимит — сплю 20 мин (5/120)
+06:37:36 похоже на лимит — сплю 20 мин (6/120)
+06:57:44 похоже на лимит — сплю 20 мин (7/120)
+07:17:52 похоже на лимит — сплю 20 мин (8/120)
+07:38:00 похоже на лимит — сплю 20 мин (9/120)
+07:58:08 похоже на лимит — сплю 20 мин (10/120)
+08:18:16 похоже на лимит — сплю 20 мин (11/120)
+08:38:24 похоже на лимит — сплю 20 мин (12/120)
+08:58:32 похоже на лимит — сплю 20 мин (13/120)
+09:18:40 похоже на лимит — сплю 20 мин (14/120)
+09:38:48 похоже на лимит — сплю 20 мин (15/120)
+09:58:56 похоже на лимит — сплю 20 мин (16/120)
+10:19:04 похоже на лимит — сплю 20 мин (17/120)
+10:39:13 похоже на лимит — сплю 20 мин (18/120)
+10:59:21 похоже на лимит — сплю 20 мин (19/120)
+11:19:29 похоже на лимит — сплю 20 мин (20/120)
+11:39:37 похоже на лимит — сплю 20 мин (21/120)
+11:59:45 похоже на лимит — сплю 20 мин (22/120)
+12:19:53 похоже на лимит — сплю 20 мин (23/120)
+12:40:02 похоже на лимит — сплю 20 мин (24/120)
+13:00:10 похоже на лимит — сплю 20 мин (25/120)
+13:20:18 похоже на лимит — сплю 20 мин (26/120)
+13:40:26 похоже на лимит — сплю 20 мин (27/120)
+14:00:34 похоже на лимит — сплю 20 мин (28/120)
+14:20:42 похоже на лимит — сплю 20 мин (29/120)
+14:40:51 похоже на лимит — сплю 20 мин (30/120)
+15:00:59 похоже на лимит — сплю 20 мин (31/120)
+15:21:05 проба прошла — продолжаем
+15:23:50 accepted: batch_0176 (120/120)
+15:24:01 accepted: batch_0181 (120/120)
+15:24:16 accepted: batch_0180 (120/120)
+15:24:34 accepted: batch_0179 (120/120)
+15:26:37 accepted: batch_0185 (120/120)
+15:26:55 accepted: batch_0182 (120/120)
+15:27:12 accepted: batch_0183 (120/120)
+15:27:36 accepted: batch_0184 (120/120)
+15:29:20 accepted: batch_0187 (120/120)
+15:29:57 accepted: batch_0186 (120/120)
+15:30:11 retry: batch_0189 (0/120 valid, attempt 1)
+15:30:22 accepted: batch_0188 (120/120)
+15:30:22 прогресс: 188/225 батчей готово
+15:33:00 accepted: batch_0190 (120/120)
+15:33:08 accepted: batch_0192 (120/120)
+15:33:22 accepted: batch_0189 (120/120)
+15:33:33 accepted: batch_0191 (120/120)
+15:35:18 retry: batch_0195 (79/120 valid, attempt 1)
+15:36:03 accepted: batch_0193 (120/120)
+15:36:03 accepted: batch_0194 (120/120)
+15:36:46 accepted: batch_0196 (120/120)
+15:37:28 accepted: batch_0197 (120/120)
+15:38:50 retry: batch_0199 (0/120 valid, attempt 1)
+15:39:36 accepted: batch_0200 (120/120)
+15:39:39 accepted: batch_0198 (120/120)
+15:39:39 прогресс: 198/225 батчей готово
+15:42:00 accepted: batch_0201 (120/120)
+15:42:06 accepted: batch_0195 (120/120)
+15:42:35 accepted: batch_0199 (120/120)
+15:42:51 accepted: batch_0202 (120/120)
+15:44:06 accepted: batch_0203 (120/120)
+15:44:09 accepted: batch_0204 (120/120)
+15:45:04 accepted: batch_0205 (120/120)
+15:46:02 accepted: batch_0206 (120/120)
+15:46:38 retry: batch_0207 (0/120 valid, attempt 1)
+15:46:44 accepted: batch_0208 (120/120)
+15:47:52 accepted: batch_0209 (120/120)
+15:49:49 accepted: batch_0210 (120/120)
+15:49:49 прогресс: 209/225 батчей готово
+15:51:53 accepted: batch_0212 (120/120)
+15:52:46 retry: batch_0211 (0/120 valid, attempt 1)
+15:52:58 accepted: batch_0213 (120/120)
+15:53:04 accepted: batch_0207 (120/120)
+15:55:04 accepted: batch_0214 (120/120)
+15:55:12 accepted: batch_0215 (120/120)
+15:55:59 accepted: batch_0216 (120/120)
+15:56:13 accepted: batch_0217 (120/120)
+15:58:21 accepted: batch_0219 (120/120)
+15:58:26 accepted: batch_0218 (120/120)
+15:59:06 accepted: batch_0221 (120/120)
+16:00:08 retry: batch_0220 (0/120 valid, attempt 1)
+16:00:08 прогресс: 219/225 батчей готово
+16:02:27 accepted: batch_0211 (120/120)
+16:03:42 accepted: batch_0220 (120/120)
+16:03:43 accepted: batch_0223 (120/120)
+16:03:45 accepted: batch_0222 (120/120)
+16:05:11 accepted: batch_0224 (120/120)
+16:06:42 accepted: batch_0225 (120/120)
+16:06:42 прогресс: 225/225 батчей готово
+16:06:42 очередь пуста — всё размечено
+16:06:42 драйвер завершён

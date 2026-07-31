@@ -1,0 +1,30 @@
+{"gold_id": 181, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Mostly praise; dislikes the newly added ads though tolerates them."}
+{"gold_id": 182, "component": "system", "quality": "performance", "severity": 2, "rationale": "App takes too much storage space; user asks to reduce app size."}
+{"gold_id": 183, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 184, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 185, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Search crashes and loading any song freezes at ~90% every time — both core flows broken."}
+{"gold_id": 186, "component": "none", "quality": "none", "severity": 0, "rationale": "Praise for support; question already answered."}
+{"gold_id": 187, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 188, "component": "ui", "quality": "reliability", "severity": 1, "rationale": "Widget blinks from time to time — intermittent rendering glitch."}
+{"gold_id": 189, "component": "ui", "quality": "functional", "severity": 2, "rationale": "Long texts render invisible since v3.17.1 — message display defect."}
+{"gold_id": 190, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Delivered wallpaper images are low resolution — poor output quality."}
+{"gold_id": 191, "component": "logic", "quality": "functional", "severity": 3, "rationale": "Scanner reports 'host is up' for any input including gibberish — results untrustworthy, tool useless."}
+{"gold_id": 192, "component": "network", "quality": "reliability", "severity": 2, "rationale": "Weather feed displays no data for long periods — flaky external data source integration."}
+{"gold_id": 193, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Praise plus feature request: home-screen bookmarks for deeply buried folders."}
+{"gold_id": 194, "component": "ui", "quality": "reliability", "severity": 2, "rationale": "Menu button pauses emulation but menu never appears; app also randomly crashes."}
+{"gold_id": 195, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 196, "component": "system", "quality": "security", "severity": 2, "rationale": "Distrust over the amount of permissions requested — over-permissioning concern."}
+{"gold_id": 197, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Feature request: ability to order/sort many channels, bots and groups."}
+{"gold_id": 198, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 199, "component": "none", "quality": "performance", "severity": 2, "rationale": "App is very slow overall; no specific component identified."}
+{"gold_id": 200, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 201, "component": "none", "quality": "none", "severity": 0, "rationale": "Rant without specifics, no actionable problem."}
+{"gold_id": 202, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Game difficulty balance complaint delivered playfully."}
+{"gold_id": 203, "component": "ui", "quality": "functional", "severity": 2, "rationale": "Corrected typos get permanently marked as hinted boxes; small touch targets provoke the errors — led to uninstall."}
+{"gold_id": 204, "component": "network", "quality": "reliability", "severity": 1, "rationale": "First-time connection setup is problematic, works fine afterwards."}
+{"gold_id": 205, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Missing at-a-glance presence status and no audio/video chat — feature gaps."}
+{"gold_id": 206, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Feature request: more QR code types available for generation in the share menu."}
+{"gold_id": 207, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 208, "component": "system", "quality": "portability", "severity": 2, "rationale": "Current measurement does not work with inductive charging on S5 — hardware-mode incompatibility."}
+{"gold_id": 209, "component": "data", "quality": "reliability", "severity": 3, "rationale": "Since last update the game keeps stopping and erases all completed puzzles — crash plus data loss."}
+{"gold_id": 210, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Screen corners are only drawn inside the app itself, not system-wide — core purpose not fulfilled."}

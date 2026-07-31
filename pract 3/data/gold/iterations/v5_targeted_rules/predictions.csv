@@ -1,0 +1,277 @@
+gold_id,component,quality,severity,reasoning
+1,logic,functional,1.0,"Feature requests: paragraph styling, underline, and heading functionality."
+7,none,none,0.0,"Pure praise, no problem described."
+11,logic,functional,2.0,"The user is experiencing a specific issue with a feature (playing three days grace songs) not working as expected, which is a functional problem."
+5,none,none,0.0,"Pure praise, no problem described."
+9,auth,functional,2.0,"The app requires choosing a browser to use it, which interferes with independent use. This is a functional issue as it restricts usage."
+8,logic,reliability,2.0,"The user is complaining about glitches in the emulator that prevent completing certain parts of games, indicating a reliability issue with the core functionality of the emulator."
+14,logic,reliability,3.0,"User attempted to edit games but got an error message, indicating a failure to perform the action."
+13,ui,usability,2.0,"User interface issue with notifications not being able to be turned off or cleared, making the app confusing and hard to use."
+16,logic,functional,1.0,Feature requests: keyboard for searching and shortcut buttons for detailed information
+17,none,none,0.0,"Pure praise, no problem described."
+15,logic,functional,2.0,"The video recording quality setting is not working correctly (480p quality selected but color of the video is misplaced), which is a functional issue."
+19,logic,functional,2.0,"Picture rotation by 90 degrees makes it unusable as a video phone, which is a functional issue with the core feature of the app."
+20,system,functional,1.0,"feature requests: tailor for chromebooks, make the text bigger, make the windows resizable"
+24,none,none,0.0,"Pure praise, no problem described."
+23,none,security,2.0,"The review mentions that the Facebook app is sharing user's email address and phone number, which is a security concern."
+27,none,none,0.0,"Pure praise, no problem described."
+25,ui,functional,2.0,"The update changed the app's appearance, making everything yellow, which indicates a visual issue with the UI."
+28,none,security,0.0,pure praise with a focus on security and privacy aspects
+29,none,none,0.0,"Pure praise, no problem described."
+30,system,reliability,2.0,Binary installation issue and error message indicate a reliability problem with the system component
+31,logic,functional,1.0,Feature request: option to disable Markdown forcing
+33,network,reliability,2.0,Sync issue with OneOffice indicates a reliability problem in the network component
+32,system,reliability,3.0,"The app force closes on a new device, indicating a reliability issue with the system component."
+34,none,security,2.0,complaint about piracy promotion and lack of moderation of harmful content
+35,none,none,0.0,"Pure praise, no problem described."
+38,none,reliability,3.0,crash prevents continued use
+39,network,reliability,3.0,"The user is unable to download music, indicating a problem with content loading."
+40,auth,reliability,3.0,Login fails with a network error despite correct credentials and fast internet — authentication reliability issue.
+36,logic,reliability,2.0,"The user attempted to open something related to the striiv device but it didn't show anything, indicating a failure in the core functionality of displaying content from the device."
+41,system,performance,2.0,"The user reports that the phone battery drains quickly, even with little use, and the phone gets hot. This indicates a performance issue related to the system component."
+42,system,portability,3.0,Cannot work on Lenovo Vibe Z
+43,logic,functional,1.0,feature request: more songs available
+44,ui,usability,2.0,UI is confusing and hard to use due to jargon-like labels on buttons
+47,none,none,0.0,"Pure praise, no problem described."
+46,logic,functional,2.0,"The user suggests that the app behaves incorrectly by turning the Wi-Fi on and off randomly, implying a malfunction in the core functionality of the app."
+45,system,portability,3.0,"The user is having trouble installing the app on a specific device (LG H812) and mentions issues with a recovery file and another app (FlashFire), indicating compatibility or installation problems."
+49,system,portability,3.0,"The app does not work on Android 7.1.1, indicating compatibility issues with the latest software."
+48,logic,functional,2.0,"The app fails to start audio book files, which is a core function of the app. This is a functional issue."
+50,none,none,0.0,"Purely generic text, no problem described."
+51,none,none,0.0,"Pure praise, no problem described."
+52,none,none,0.0,"Pure praise, no problem described."
+53,none,none,0.0,"Pure praise, no problem described."
+56,none,none,0.0,"Pure praise, no problem described."
+55,none,none,0.0,Non-English or meaningless text
+54,system,reliability,1.0,"The user is annoyed by the need to update the app, which indicates a reliability issue with the update mechanism."
+59,none,none,0.0,"Pure praise, no problem described."
+57,system,reliability,3.0,"Installation of the update fails with error -502, preventing the app from working — system update failure."
+60,logic,functional,2.0,"The app incorrectly identifies files as not being a game, which is a functional issue with the core logic of the app."
+61,logic,functional,0.0,feature request: monster type
+63,logic,reliability,3.0,Emulator does not work after update — core function fails entirely.
+64,logic,functional,1.0,feature request: see the networks from past runs on the map in the app
+65,ui,usability,1.0,"User is asking for help on how to use the game, indicating a usability issue with the UI."
+62,ui,reliability,3.0,"The user mentions that the app doesn't work properly and requires double-tapping the screen frequently to prevent blurriness, indicating a reliability issue with the user interface."
+66,logic,functional,2.0,"User cannot add own image, which is a core feature of the app — functional issue."
+69,none,none,0.0,"generic text, no specific problem described"
+67,auth,reliability,3.0,"User cannot register or login, no password recovery feature — authentication failure."
+70,network,reliability,2.0,"The user mentions that the app does not download the next days puzzles, indicating a reliability issue with the network component."
+71,system,portability,3.0,Cannot install the app on a specific device (Tab 8.0).
+72,system,functional,1.0,"User is asking about the installation process, which is a system-level question."
+73,ui,functional,1.0,"The user requests the addition of landscape mode support, indicating a missing feature related to UI rotation."
+75,auth,none,0.0,no problem described in the component area
+74,auth,functional,2.0,"The user mentions that the app does not ask for root access as expected, preventing modification of the hosts file. This is a functional issue related to authentication and permissions."
+76,logic,functional,0.0,Feature request: need for Santali font
+77,logic,performance,2.0,lagging score cursor indicates a performance issue with the app's core functionality
+79,logic,performance,2.0,"Comparison with WhatsApp indicates that the app's performance is slower, which is a performance issue."
+78,ui,usability,2.0,The user is not satisfied with the graphical display and finds it difficult to view items when there are many of them. This indicates a usability issue related to the UI.
+80,none,none,0.0,"pure praise, no problem described"
+81,logic,functional,1.0,feature request: note function for each day
+83,none,reliability,3.0,crash with no clue about WHERE it happens
+82,ui,reliability,3.0,"Chat interaction crashes the app, preventing message sending — UI issue causing reliability problems."
+84,ui,functional,1.0,"The user suggests that the scroll position saving feature is missing or not working correctly, which affects the user experience."
+85,network,reliability,3.0,User reports that downloads do not work despite trying to reinstall the app and checking the internet connection — network issue causing reliability problems.
+86,system,reliability,3.0,"The user reports multiple issues: the app doesn't work on Lollipop, menus are not rendering correctly, calls cannot be hung up, and notifications do not disappear. These issues indicate a reliability problem with the app's core functionality."
+87,network,reliability,3.0,"The user reports that the app used to work but now does not connect at all, indicating a reliability issue with the network component."
+88,system,reliability,3.0,The app does not start after the update — system failure.
+91,system,portability,3.0,Cannot run on Note 4 but works on S4 Active
+92,network,reliability,2.0,"Connection issue reported when logging into Coc, despite good internet connection — network reliability problem."
+90,system,reliability,3.0,"The review mentions 'Apdate google play services', which suggests there might be an issue with the update process or Google Play services. This is likely a system-level issue affecting the reliability of the app or the platform services."
+94,system,reliability,3.0,"The app does not work on MIUI 8, indicating a compatibility issue with the operating system."
+95,none,none,1.0,"generic complaint about lack of documentation and non-existent certificates, not specific to any component"
+96,logic,reliability,2.0,The app used to load tram times but no longer does
+99,none,none,0.0,"Pure praise, no problem described."
+98,system,portability,2.0,"The user mentions that the emulator does not properly support Android 5.0+ and requires a 'nightly' build for debugging, which runs slower. This indicates compatibility issues with newer Android versions."
+100,ui,reliability,2.0,Volume control is disabled on Pixel XL — UI component behaves incorrectly
+97,ui,usability,1.0,"The reviewer comments on typical colors and shades, indicating a UI-related issue with the app's visual design, and suggests it's not suitable for professional use due to its design, implying it's too simplistic or not professional-looking. This is a usability issue as it concerns the user interface and its suitability for a particular user group."
+102,system,reliability,3.0,"The user reports that the app does not work on a specific device (S7 Edge), indicating a compatibility issue."
+103,system,portability,3.0,"The user is complaining about the app's inability to work with Apple devices, indicating a compatibility issue."
+104,none,none,0.0,"Pure praise, no problem described."
+105,none,none,0.0,"Pure praise, no problem described."
+106,ui,usability,1.0,UI inconsistency across Android versions is confusing
+107,logic,functional,0.0,Feature request: support for MyApps to enhance Spotify integration
+108,logic,reliability,3.0,"Crashes every time a song is searched for — core function fails, app unusable."
+109,logic,functional,0.0,feature request: add picture from app's personal image pack
+110,logic,reliability,2.0,functional
+111,system,functional,2.0,Encryption failure is a functional issue affecting the core operation of the app.
+112,none,none,0.0,"purely generic text, no specific problem described"
+113,logic,reliability,2.0,Crashes when trying to rate an anime — core function (rating) fails.
+114,system,performance,1.0,"The user mentions battery drain, which is a performance issue related to system resources."
+115,none,none,0.0,"generic text, no problem described"
+117,ui,usability,2.0,"The user is complaining about the visual feedback (pink boxes) and the incorrect highlighting of wrong letters, which makes the interface confusing and annoying to use."
+119,none,none,0.0,"Pure praise, no problem described."
+118,logic,reliability,2.0,The app loses the last reading position after updates — reading position is not saved correctly.
+120,ui,usability,1.0,"The user mentions that ComicRack's interface made it hard to read and enjoy a comic, and that the app zooms in when trying to go to the next page. The user also mentions that the current app doesn't have a zoom function, which is fine with them. This indicates a usability issue with the interface of ComicRack."
+122,ui,none,0.0,"The review mentions that icons are working in a specific ROM, which is a positive statement without any problem described."
+123,logic,functional,1.0,Feature request: shortcut to set the winner. This is a request for a new feature or improvement to an existing feature.
+124,ui,usability,1.0,"The user mentions confusing settings, indicating a usability issue despite the app working well."
+126,system,none,0.0,"The review does not describe a specific problem, but rather a general statement about the importance of Google services for the installation of Google apps."
+127,ui,usability,2.0,"User finds the home screen cards idiotic and useless, indicating a usability issue with the UI design."
+130,none,none,0.0,"Pure praise, no problem described."
+128,logic,functional,2.0,Picture quality is poor when using the front camera — core function (image capture) underperforms expectations.
+129,data,functional,1.0,Feature request for backup functionality of WhatsApp messages
+132,data,functional,2.0,SMS/CALL LOGS are not backed up automatically — missing core feature
+134,network,reliability,2.0,waiting for network message after several days of use indicates a reliability issue with network connectivity
+133,ui,functional,2.0,"The user is unable to change the color assigned to the calendar, which is a feature request and a usability issue as it concerns an existing feature that is hard to use. Additionally, the user mentions uninstalling and reinstalling the app to get it to update, which is a minor inconvenience."
+135,none,none,0.0,"Pure praise, no problem described."
+137,none,none,0.0,"Pure praise, no problem described."
+136,system,reliability,3.0,"TalkBack usage causes app to stop working, requiring phone restart — system issue causing app instability."
+138,logic,functional,1.0,Feature request for an indication of message delivery status.
+139,logic,performance,2.0,User complains about slow performance when moving images between folders
+140,none,usability,1.0,general statement about confusion without specifics
+141,logic,reliability,2.0,Fails to save edits when exiting editor
+142,none,none,0.0,The review does not describe a specific problem or quality issue.
+145,none,reliability,2.0,"general statement about bugs, no specific component mentioned"
+143,logic,functional,0.0,"The review is a feature request, asking if the app can repair the camera. This maps to component=logic (or the relevant component) with quality=functional; severity is usually 0-1."
+147,logic,functional,0.0,feature request
+146,system,reliability,3.0,Update of Google Play Services does not work at all — platform service failure
+144,logic,usability,1.0,"The user finds the game more difficult and less fun due to changes in the game mechanics, which makes it harder to use. This is an issue of usability as the feature already exists but is perceived as harder to use."
+149,ui,usability,2.0,usability issue as the app is described as confusing and unnecessary
+150,logic,usability,1.0,"User is expressing dissatisfaction with the interface, specifically mentioning the lack of a bulk delete option."
+151,none,none,0.0,"The text is a feature request or question, not a complaint or problem description."
+152,none,none,0.0,Purely negative opinion without a specific problem
+153,none,none,0.0,"Pure praise, no problem described."
+155,none,none,0.0,"Pure praise, no problem described."
+154,none,reliability,3.0,"general statement about the app not working well, no specific component or quality issue identified"
+159,none,none,0.0,"Pure praise, no problem described."
+160,system,none,0.0,"Pure praise or neutral text, no problem described."
+156,logic,functional,0.0,"Feature requests: Google Art Project integration and interval picture change. Also, feature request: changing pictures considering artistic styles."
+157,logic,functional,2.0,"Complaint about video recording being too dark, which affects usability. It is a functional issue as it concerns a specific feature (video recording) that does not perform as expected."
+161,none,reliability,1.0,"general reliability issue, no specifics"
+162,system,functional,0.0,Feature request for multi-window support
+163,none,reliability,3.0,crashes mentioned
+168,none,none,0.0,"Pure nostalgia, no problem described"
+167,system,reliability,3.0,Crashes at startup on Android Marshmallow
+165,logic,functional,2.0,"The user attempted to move or copy something and the action failed, indicating a problem with the core functionality of the app."
+166,logic,functional,1.0,"The user mentions not being able to find specific artists and older songs, indicating a missing or incorrect feature in the app's search functionality."
+164,system,reliability,3.0,"The user states that the app 'never worked' and 'doesn't work with my S6 Edge,' indicating a reliability issue with the app's functionality on a specific device."
+170,none,reliability,3.0,app crashes when trying to resume a game
+169,data,reliability,3.0,"Data loss issue with books stored in phone storage after updates, making the app unreliable."
+171,data,reliability,3.0,Data loss when exiting the app — critical data loss.
+172,none,none,0.0,"Purely a question and a positive comment about the app, no problem described."
+173,none,none,0.0,"Pure praise, no problem described."
+174,auth,security,2.0,"Complaint about excessive permissions and ads, which are considered security issues due to privacy concerns and potential financial exploitation."
+175,data,functional,1.0,Feature request for automatic cloud saving and mention of lost data due to lack of cloud backup
+176,logic,functional,1.0,"The user mentions that the game is incomplete, which indicates a missing or underdeveloped feature."
+177,logic,functional,0.0,feature request: to change the position of the last song in the playlist
+179,none,none,0.0,"Pure praise, no problem described."
+178,system,none,0.0,The review is a general rant and does not describe a specific problem or quality issue.
+180,system,performance,2.0,The user complains about the need for frequent updates that take up a lot of internal memory space — resource consumption issue.
+181,none,none,0.0,Pure praise with no specific problem described
+183,none,none,0.0,"Pure praise, no problem described."
+184,none,none,0.0,"Pure praise, no problem described."
+182,system,performance,1.0,"The user is complaining about the app's size, which is a performance issue related to system resources."
+185,logic,reliability,3.0,Search function crashes and song loading freezes — core functions (search and song loading) are unreliable.
+186,none,none,0.0,"Pure praise, no problem described"
+187,none,none,0.0,"Pure praise, no problem described."
+188,ui,reliability,1.0,The widget blinks from time to time
+189,ui,functional,2.0,"The user cannot see long texts, indicating a UI issue with displaying text properly. This is a functional problem as it affects the core functionality of the app."
+190,logic,functional,1.0,"Image quality is a core function of an app that processes images, and poor quality is a functional issue."
+192,network,reliability,2.0,"weather feed is not working consistently, sometimes it displays no weather information"
+193,logic,functional,1.0,Feature request: the ability to add bookmarks to folders on the Android home screen/desktop is missing — a missing capability
+191,network,functional,2.0,"The user is reporting that the app returns 'host is up' regardless of the input, including gibberish. This indicates a functional issue with the app's core logic or functionality related to network requests."
+194,ui,reliability,2.0,"Emulation pauses and the menu does not show when the menu button is hit, and the app randomly crashes — UI issue causing unresponsiveness and crashes."
+195,none,none,0.0,"Pure praise, no problem described."
+196,system,security,2.0,Questions why the app requests excessive permissions — privacy concern.
+197,ui,functional,0.0,"feature request for a button to order channels, bots, and groups"
+198,none,none,0.0,"Pure praise, no problem described."
+199,logic,performance,2.0,"The user complains about the app's performance, specifically mentioning its slowness."
+200,none,none,0.0,"Pure praise, no problem described."
+201,none,none,0.0,Purely negative sentiment without a specific complaint or problem described.
+202,none,usability,1.0,"general comment about difficulty, no specific feature or problem identified"
+203,ui,usability,2.0,User experience issue with keyboard input and hinted corrections
+204,network,reliability,1.0,"connection problems on first launch, but works fine after that"
+206,logic,functional,1.0,Feature request: more QR code types in the share menu for generating codes.
+205,ui,functional,1.0,"The user mentions the absence of a feature (online status of contacts and audio/video chat), which is a functional issue related to the UI component."
+207,none,none,0.0,"Pure praise, no problem described."
+208,system,portability,2.0,"The app does not work with inductive charging on a Samsung S5, only via USB, which indicates compatibility issues with a specific charging method."
+209,logic,reliability,3.0,Game keeps stopping and erases all the puzzle progress after the update — core function fails and data is lost.
+210,ui,usability,2.0,"The user is confused about where the corners are accessible outside the app, indicating a usability issue with the feature's implementation."
+211,ui,functional,1.0,"The user is expressing dissatisfaction with the removal of a feature (dark theme), which is a functional issue."
+212,none,none,0.0,"Pure praise, no problem described."
+213,logic,functional,2.0,"The user states that the app used to provide results but now does not, indicating a functional issue with the app's core functionality."
+214,system,portability,3.0,Cannot work on Galaxy S7 while it works on Galaxy S4 — device compatibility issue.
+215,none,none,0.0,"Pure praise, no problem described."
+218,ui,functional,0.0,"Widgets are mentioned as liked, and a feature request for saving data and tiered habits is included."
+216,system,portability,3.0,"The app requires rooting the phone to work, which makes it incompatible with standard device settings."
+217,system,portability,3.0,"The app does not work on the Samsung Galaxy Prevail, indicating compatibility issues with a specific device."
+219,none,none,0.0,"Pure praise, no problem described."
+220,ui,reliability,3.0,"User cannot type, which is a UI issue affecting usability, and the problem is severe enough to prevent use of the app."
+221,ui,usability,2.0,The user is complaining about the background noise that is difficult to control and is causing them to stop using the program. This is an issue with the user interface and its usability.
+223,none,none,0.0,"Purely unrelated text, no problem described."
+222,none,none,0.0,"Pure praise, no problem described."
+224,logic,reliability,3.0,"The game stops in loading of a battle even if the internet is on or off — core function (loading a battle) fails, app is not usable."
+225,system,reliability,3.0,"The user is complaining about the inability to find the su binary after an update, indicating a system-level issue with the update."
+226,logic,functional,2.0,The user mentions two issues: frequent ghost comment notifications and the inability to link more than one AdMob block per app. Both are related to core functionality of the app.
+227,logic,reliability,2.0,"The app sometimes doesn't play sound on finishing countdown, which indicates a reliability issue with the app's functionality."
+228,ui,usability,2.0,UI is convoluted and makes tab management inconvenient
+229,none,none,0.0,"Pure praise, no problem described."
+230,none,none,0.0,"Pure praise, no problem described."
+231,none,reliability,3.0,general statement about the app not working at all
+232,none,none,0.0,"Pure praise, no problem described."
+233,none,none,0.0,"Pure praise, no problem described."
+234,none,none,0.0,"Pure praise, no problem described."
+235,logic,functional,1.0,feature request: make it like Athena's
+236,logic,reliability,3.0,"The app used to work but stopped functioning after updates, specifically it can't open files anymore"
+238,none,none,0.0,generic text without a specific problem
+239,none,usability,0.0,"pure praise, no problem described"
+237,logic,functional,2.0,"The app incorrectly indicates that the TV is level when it is not, this is a functional issue with the app's core functionality."
+241,none,none,0.0,"Pure praise, no problem described."
+240,logic,functional,2.0,"The user is unable to download images as expected, indicating a functional issue with the download feature."
+242,ui,functional,1.0,Feature request for an unblur button
+243,logic,functional,2.0,Search function does not find new songs — core function (search) underperforms expectations.
+245,none,none,0.0,"Pure praise, no problem described."
+244,ui,functional,1.0,Complaint about missing features: dark theme and app lock password. Both are missing core features.
+246,network,reliability,3.0,Can't download content — network issue causing content loading to fail.
+247,none,none,0.0,"Pure praise, no problem described."
+248,none,reliability,1.0,mention of crashes that happen occasionally
+249,logic,functional,1.0,feature request: more artists
+250,system,portability,3.0,Cannot install the app on the phone
+251,ui,functional,2.0,Clue boxes are zoomed in and the clue size option does nothing — UI element behaves incorrectly
+253,logic,functional,1.0,Feature request: make Telegram not download pictures that have been deleted off the phone
+252,logic,reliability,2.0,"The scanner does not focus, which indicates a reliability issue as it used to work fine in the past but now fails to function correctly."
+254,system,usability,1.0,"User expresses frustration with mandatory apps, indicating difficulty in managing or understanding app permissions/installation."
+256,logic,performance,2.0,lagging issue affecting performance
+257,system,usability,2.0,"User cannot figure out how to remove the app, and finds it useless."
+255,system,portability,2.0,"The user mentions that the app does not support Android 7.0 properly and has issues with finding the DB and key file, as well as updating the DB on Android 6.0 and higher. This indicates compatibility issues with different versions of Android."
+259,logic,functional,0.0,Feature request: add scroll view
+258,none,reliability,3.0,The app crashes before the game starts and is slow — reliability issue.
+260,logic,reliability,2.0,"The user is reporting that the app is not working and requires setting the background server to foreground, indicating a reliability issue with the core functionality of the app."
+262,system,reliability,3.0,"App starts by itself at random times, indicating a reliability issue with the system component."
+263,none,none,0.0,"Pure praise, no problem described."
+261,system,portability,3.0,"The app does not display correctly on the Galaxy Note 4 with S-View flip cover, and it lacks certain features like MMS, multiple email accounts, etc. This indicates compatibility issues and missing features."
+264,logic,functional,1.0,Feature request for sharing a link to download games — missing capability to share links.
+265,ui,usability,2.0,"User complains about not being able to turn off notifications, which is a usability issue with the UI."
+266,logic,functional,0.0,feature request: folder size indicator
+267,none,none,0.0,"Pure praise, no problem described."
+269,none,none,0.0,"Pure praise, no problem described."
+270,ui,usability,1.0,"Typing experience is described as not good, which is a usability issue."
+271,logic,functional,2.0,"User couldn't find the songs they were looking for, indicating a problem with the search functionality"
+272,none,none,0.0,"Purely a question about how to play the game, no problem described"
+274,logic,functional,0.0,feature request: add a Refresh Notifications button
+275,none,none,0.0,"Pure praise, no problem described."
+273,none,none,0.0,"Pure praise with a caveat about the existence of better apps, no specific problem described"
+276,logic,functional,0.0,Feature request: import decks from SD card instead of internal storage
+277,logic,functional,2.0,"complaint about incorrect flash usage and missing last picture, as well as the lack of custom camera settings — functional issues"
+279,none,none,0.0,"Pure praise, no problem described."
+282,auth,none,0.0,"pure praise, no problem described"
+281,none,none,0.0,"Pure praise, no problem described."
+278,logic,reliability,3.0,"Freezing, quitting, and graphics glitches indicate reliability issues, while the lack of cheats and save states points to functional issues. Bad controls could be usability or logic depending on context, but in this case, it's likely related to the core functionality of the emulator."
+280,logic,performance,2.0,"The user reports that the app slows down the phone, drains the battery, and does not stop running, which indicates a performance issue."
+283,ui,usability,2.0,"The user mentions that the interface is clunky and obscure, it takes a long time to open large files, the app forgets the reading position, and has a weird way of zooming and wrapping text. These are all usability issues."
+285,none,none,0.0,"Pure praise, no problem described."
+284,none,none,0.0,non-sensical text
+286,none,none,0.0,"Pure praise, no problem described."
+288,system,performance,1.0,User is complaining about the update speed
+287,ui,usability,1.0,user finds the app difficult to control
+289,none,none,0.0,"Pure praise, no problem described."
+291,ui,functional,2.0,"The user is having trouble with the keyboard layout settings not retaining their choice, which is a usability issue related to functionality."
+292,ui,reliability,2.0,Widgets disappear after reboot — UI issue with persistent state.
+290,logic,reliability,3.0,"The game stops working after a few seconds and the character becomes invisible, indicating a crash or failure in the core functionality of the game."
+294,none,none,0.0,"Pure praise, no problem described."
+293,system,usability,2.0,User is confused about how to unroot their device and can't find an uninstall option — interaction/design problem.
+295,network,reliability,3.0,The user is having trouble accessing the game due to issues with Google Play services
+296,ui,functional,1.0,Feature request: notification panel
+298,none,reliability,3.0,"App crashes before it opens — reliability issue, no specific component identified"
+299,none,none,0.0,"Pure praise, no problem described."
+300,logic,functional,2.0,"User is unable to post pictures, which is a core feature of the app. This is a functional issue."

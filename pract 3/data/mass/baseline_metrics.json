@@ -1,0 +1,44 @@
+{
+  "component/logreg": {
+    "test_acc": 0.6187,
+    "test_macro_f1": 0.6074,
+    "gold_acc": 0.6918,
+    "gold_macro_f1": 0.5806,
+    "gold_kappa": 0.5935
+  },
+  "component/linearsvc": {
+    "test_acc": 0.6143,
+    "test_macro_f1": 0.5999,
+    "gold_acc": 0.6846,
+    "gold_macro_f1": 0.5743,
+    "gold_kappa": 0.5841
+  },
+  "quality/logreg": {
+    "test_acc": 0.6914,
+    "test_macro_f1": 0.6649,
+    "gold_acc": 0.7276,
+    "gold_macro_f1": 0.6381,
+    "gold_kappa": 0.6524
+  },
+  "quality/linearsvc": {
+    "test_acc": 0.6993,
+    "test_macro_f1": 0.6664,
+    "gold_acc": 0.7312,
+    "gold_macro_f1": 0.6409,
+    "gold_kappa": 0.656
+  },
+  "severity/logreg": {
+    "test_acc": 0.5869,
+    "test_macro_f1": 0.5847,
+    "gold_acc": 0.6846,
+    "gold_macro_f1": 0.6579,
+    "gold_kappa": 0.8062
+  },
+  "severity/linearsvc": {
+    "test_acc": 0.5787,
+    "test_macro_f1": 0.5711,
+    "gold_acc": 0.6703,
+    "gold_macro_f1": 0.6364,
+    "gold_kappa": 0.7917
+  }
+}

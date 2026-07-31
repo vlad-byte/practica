@@ -1,0 +1,30 @@
+{"gold_id": 211, "component": "ui", "quality": "functional", "severity": 1, "rationale": "Dark theme was removed in an update — feature regression."}
+{"gold_id": 212, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 213, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "Search used to return at least some results, now returns nothing — core function degraded to broken."}
+{"gold_id": 214, "component": "system", "quality": "portability", "severity": 3, "rationale": "Worked great on Galaxy S4 but does not work on S7 — newer-device incompatibility."}
+{"gold_id": 215, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 216, "component": "system", "quality": "portability", "severity": 2, "rationale": "App does not work without root — environment requirement the user did not expect."}
+{"gold_id": 217, "component": "system", "quality": "portability", "severity": 2, "rationale": "Barcode scanning does not work on Samsung Galaxy Prevail (user notes no barcode app works there)."}
+{"gold_id": 218, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Praise plus feature requests: numeric tracking alongside habits and tiered/partial habit completion."}
+{"gold_id": 219, "component": "none", "quality": "none", "severity": 0, "rationale": "Incoherent text, noise."}
+{"gold_id": 220, "component": "ui", "quality": "reliability", "severity": 3, "rationale": "Cannot type anything into the terminal — input handling broken, app unusable."}
+{"gold_id": 221, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Background noise volume resets itself on every frequency change — setting not persisted, unusable for sensory-sensitive user."}
+{"gold_id": 222, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 223, "component": "none", "quality": "none", "severity": 0, "rationale": "Incoherent text, noise."}
+{"gold_id": 224, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "A specific game consistently hangs at battle loading in the emulator."}
+{"gold_id": 225, "component": "system", "quality": "reliability", "severity": 2, "rationale": "After latest update the su binary is not found — root management broken."}
+{"gold_id": 226, "component": "logic", "quality": "reliability", "severity": 1, "rationale": "Ghost comment notifications appear too often; cannot link more than one AdMob block per app."}
+{"gold_id": 227, "component": "logic", "quality": "reliability", "severity": 2, "rationale": "Timer often fails to play the finishing sound despite correct settings — core function unreliable."}
+{"gold_id": 228, "component": "ui", "quality": "usability", "severity": 1, "rationale": "Convoluted UI makes tab management inconvenient."}
+{"gold_id": 229, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 230, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 231, "component": "data", "quality": "reliability", "severity": 3, "rationale": "Contacts sync app did not work at all — total failure of its single purpose."}
+{"gold_id": 232, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 233, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise."}
+{"gold_id": 234, "component": "none", "quality": "none", "severity": 0, "rationale": "Generic praise/comparison."}
+{"gold_id": 235, "component": "logic", "quality": "functional", "severity": 1, "rationale": "Armor builder feature needs improvement; comparison to a better competitor tool."}
+{"gold_id": 236, "component": "logic", "quality": "reliability", "severity": 3, "rationale": "After the last two updates the reader will not open files at all — core function broken by regression."}
+{"gold_id": 237, "component": "logic", "quality": "functional", "severity": 2, "rationale": "Level measurement shows level when the surface is not — inaccurate results caused a crooked TV mount."}
+{"gold_id": 238, "component": "none", "quality": "reliability", "severity": 1, "rationale": "Vague 'wish it worked better' without specifics."}
+{"gold_id": 239, "component": "none", "quality": "none", "severity": 0, "rationale": "Pure praise."}
+{"gold_id": 240, "component": "network", "quality": "reliability", "severity": 2, "rationale": "Image download button produces an empty download notification and images never download (Android 4.4.2)."}
